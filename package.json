@@ -75,10 +75,6 @@
   },
   "pnpm": {
     "overrides": {
-      "mdast-util-gfm-autolink-literal": "2.0.0",
-      "@ant-design/pro-components": {
-        "antd": "$antd"
-      }
     }
   }
 }
