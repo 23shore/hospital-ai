@@ -1,0 +1,55 @@
+.tag-group-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 14px;
+  max-height: 300px;
+  overflow: auto;
+  .tag-group-item {
+    width: calc(33.33% - 11px);
+    padding: 4px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #f4f8ff;
+    border: 1px solid #f4f8ff;
+    border-radius: 44px;
+    position: relative;
+    .label {
+      font-size: 14px;
+      color: #3d3d3d;
+      // 一行加省略号
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .anticon-close-circle {
+      position: absolute;
+      right: -10px;
+      top: -10px;
+      margin: 6px;
+    }
+  }
+  &.lingShan {
+    .tag-group-item {
+      &.selected {
+        background: #f4f8ff;
+        border: 1px solid #1c80fb;
+        .label {
+          color: #1c80fb;
+        }
+      }
+    }
+  }
+  &.suShan {
+    .tag-group-item {
+      &.selected {
+        background: #f9fdfc;
+        border: 1px solid #54b58e;
+        .label {
+          color: #54b58e;
+        }
+      }
+    }
+  }
+}

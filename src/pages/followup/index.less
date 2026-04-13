@@ -1,0 +1,201 @@
+.follow-up-page {
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  .ant-btn-disabled,.ant-btn-variant-outlined:disabled{
+    background: #fff!important;
+  }
+
+  .ant-input-group-addon {
+    background: #fff;
+    font-size: 16px;
+    color: #1c1c1e;
+  }
+  .follow-up-search {
+    display: flex;
+    align-items: center;
+    padding: 16px 0;
+    gap: 12px;
+    .ant-picker {
+      background: #fff;
+      font-size: 18px;
+      width: 210px !important;
+    }
+    .reload-icon {
+      width: 60px;
+      height: 40px;
+      background: #fff;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .ant-spin-nested-loading{
+    flex:1;
+  }
+  .follow-up-list {
+    flex: 1;
+    background: #fff;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+
+    .follow-up-list-content {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 0 8px 12px;
+      height: 100%;
+      max-height: 350px;
+      .follow-up-list-item {
+        width: calc(25% - 12px);
+        padding: 4px 12px;
+        background: #ffffff;
+        // box-shadow: 0px 0px 10px 0px rgba(12, 16, 88, 0.1);
+        // 兼容性 box-shadow
+        -webkit-box-shadow: 0px 0px 10px 0px #e8e8e9;
+        -moz-box-shadow: 0px 0px 10px 0px #e8e8e9;
+        box-shadow: 0px 0px 10px 0px #e8e8e9;
+        border-radius: 8px;
+        flex:none!important;
+        position: relative;
+        height: 48%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        .list-item-dot{
+          content: '';
+          position: absolute;
+          top: 10px;
+          right: 10px;
+          width: 8px;
+          height: 8px;
+          background: #FF6767;
+          border-radius: 50%;
+        }
+        .list-item-head {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          .list-item-head-avatar {
+            width: 56px;
+            height: 56px;
+          }
+          .list-item-head-name {
+            font-weight: 500;
+            font-size: 18px;
+            color: #1c1c1e;
+            // 超出显示省略号
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            flex: 1;
+            min-width: 0;
+            padding: 0 4px;
+            box-sizing: border-box;
+            padding-right: 12px;
+            .list-item-head-name-text {
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+              span {
+                font-size: 15px;
+                color: #9e9e9e;
+                font-weight: 400;
+                padding-top: 16px;
+              }
+              span + span {
+                margin-left: 24px;
+              }
+            }
+          }
+        }
+        .list-item-tags {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+          padding: 12px 0;
+          .no-tag{
+            height: 28px;
+          }
+          .list-item-tag {
+            // flex: 1;
+            width: 30%;
+            height: 28px;
+            // background: rgba(211, 89, 5, 0.1);
+            background: #fbefeb;
+            font-weight: 400;
+            font-size: 13px;
+            color: #d35905;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            // 超出显示省略号
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            max-width: 100%;
+            padding: 0 4px;
+            box-sizing: border-box;
+            
+            // 确保文本内容能够正确显示省略号
+            span {
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+              width: 100%;
+              text-align: center;
+            }
+          }
+        }
+        .list-item-btns{
+          flex:1;
+          display: flex;
+          align-items: center;
+          border-top: 1px solid #e5e5e5;
+          // padding-top: 6px;
+          gap: 12px;
+          justify-content: space-between;
+          span{
+            flex:1;
+            text-align: center;
+            font-size: 15px;
+            color: #9e9e9e;
+          }
+        }
+      }
+    }
+    .follow-up-pagination {
+      padding: 4px 8px 8px 8px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .follow-up-list-content-no-data{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      font-size: 16px;
+      color: #9e9e9e;
+      font-weight: 400;
+    }
+    .ant-spin-container{
+      height: 100%;
+    }
+   
+  }
+  // .follow-up-list div:first-child{
+  //   flex: 1;
+  // }
+  td,
+  th {
+    padding: 0;
+    text-align: center!important;
+  }
+}

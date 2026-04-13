@@ -1,0 +1,288 @@
+.markdown-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  
+  .ant-spin-dot {
+    font-size: 24px;
+  }
+  
+  .ant-spin-text {
+    color: #595959;
+    font-size: 14px;
+  }
+}
+
+.markdown-renderer {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  
+  .markdown-content {
+    flex: 1;
+    min-width: 0;
+    color: #24292e;
+    line-height: 1.6;
+    font-size: 15px;
+    
+    // 标题样式
+    .markdown-h1 {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 0 0 24px 0;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #e1e4e8;
+      
+      &:first-child {
+        margin-top: 0;
+      }
+    }
+    
+    .markdown-h2 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 32px 0 16px 0;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e1e4e8;
+    }
+    
+    .markdown-h3 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 24px 0 12px 0;
+    }
+    
+    h4, h5, h6 {
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 20px 0 12px 0;
+    }
+    
+    // 段落样式
+    p {
+      margin: 0 0 16px 0;
+      color: #24292e;
+      line-height: 1.6;
+      font-size: 16px;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    
+    // 列表样式
+    ul, ol {
+      margin: 16px 0;
+      padding-left: 24px;
+      
+      li {
+        margin: 4px 0;
+        line-height: 1.6;
+        
+        p {
+          margin: 4px 0;
+          font-size: 16px;
+        }
+        
+        ul, ol {
+          margin: 8px 0;
+        }
+      }
+    }
+    
+    // 代码样式
+    .inline-code {
+      background: rgba(175, 184, 193, 0.2);
+      padding: 2px 4px;
+      border-radius: 3px;
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 85%;
+      color: #e36209;
+    }
+    
+    // 代码块样式 - ReactMarkdown自动生成pre标签
+    pre {
+      background: #f6f8fa;
+      border: 1px solid #e1e4e8;
+      border-radius: 6px;
+      margin: 16px 0;
+      overflow-x: auto;
+      
+      .code-block {
+        display: block;
+        padding: 16px;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 12px;
+        line-height: 1.45;
+        color: #24292e;
+        background: transparent;
+        border: none;
+        margin: 0;
+      }
+    }    
+    // 引用块样式
+    .markdown-blockquote {
+      margin: 16px 0;
+      padding: 0 16px;
+      border-left: 4px solid #dfe2e5;
+      background: #f8f9fa;
+      color: #6a737d;
+    }
+    
+    // 表格样式
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 16px 0;
+      
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        border-spacing: 0;
+        
+        th, td {
+          padding: 8px 12px;
+          border: 1px solid #e1e4e8;
+          text-align: left;
+          font-size: 13px;
+          line-height: 1.5;
+        }
+        
+        th {
+          background: #f6f8fa;
+          font-weight: 600;
+          color: #24292e;
+        }
+        
+        td {
+          color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+          background: #f8f9fa;
+        }
+      }
+    }
+    
+    // 图片样式
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin: 16px 0;
+    }
+    
+    // 链接样式
+    a {
+      color: #0366d6;
+      text-decoration: none;
+      
+      &:hover {
+        color: #0366d6;
+        text-decoration: underline;
+      }
+      
+      &:visited {
+        color: #6f42c1;
+      }
+    }
+    
+    // 分割线样式
+    hr {
+      height: 1px;
+      background: #e1e4e8;
+      border: none;
+      margin: 24px 0;
+    }
+    
+    // 响应式设计
+    @media (max-width: 768px) {
+      font-size: 13px;
+      
+      .markdown-h1 {
+        font-size: 24px;
+      }
+      
+      .markdown-h2 {
+        font-size: 20px;
+      }
+      
+      .markdown-h3 {
+        font-size: 16px;
+      }
+      
+      ul, ol {
+        padding-left: 20px;
+      }
+      
+      .code-block code {
+        padding: 12px;
+        font-size: 11px;
+      }
+      
+      .table-wrapper {
+        font-size: 12px;
+        
+        table th, table td {
+          padding: 6px 8px;
+        }
+      }
+    }
+  }
+  
+  .markdown-toc {
+    width: 300px;
+    background: #fff;
+    padding: 16px;
+    box-shadow: -1px 2px 8px rgba(0, 0, 0, 0.1);
+    height:calc(100vh - 76px) ;
+    overflow-y: auto;
+    position: fixed;
+    top: 76px;
+    right: 110px;
+    z-index: 9;
+
+    .ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      
+      .li {
+        margin: 0;
+        padding: 2px 0;
+        
+        a {
+          display: block;
+          font-size: 15px;
+          line-height: 1.4;
+          color: #323233!important;
+          text-decoration: none!important;
+          padding: 4px 8px;
+          transition: all 0.2s ease;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+          
+          &:hover {
+            color: #0366d6;
+          }
+        }
+        
+        .ul {
+          margin-left: 12px;
+          border-left: 1px solid #e1e4e8;
+          padding-left: 8px;
+          
+          .li a {
+            font-size: 15px;
+            color: #6a737d;
+          }
+        }
+      }
+    }
+  }
+} 

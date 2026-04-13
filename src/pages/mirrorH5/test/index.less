@@ -1,0 +1,25 @@
+.test-page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  // 禁止文字选择和长按复制
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-touch-callout: none; // 禁止iOS长按弹出菜单
+  
+  .test-page-content {
+    flex: 1;
+    min-height: 0;
+  }
+  .test-ask-container {
+    background-color: #fcf7e9;
+    width: 100%;
+    height: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+    display: flex;
+  }
+}

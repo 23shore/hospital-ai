@@ -1,0 +1,289 @@
+// 文档中心
+.document-wrap {
+  padding-top: 76px;
+
+  .document-container {
+    display: flex;
+    width: 1700px;
+    height: 100%;
+    margin: 0 auto;
+    background: #fff;
+    position: relative;
+  }
+
+  .document-sidebar {
+    padding-top: 10px;
+    width: 300px;
+    background: #fff;
+    position: fixed;
+    left: 110px;
+    top: 76px;
+    z-index: 9;
+    height: calc(100vh - 76px);
+    overflow: auto;
+    box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.1);
+
+    .ant-menu-item {
+      width: 100%;
+      margin: 0;
+      border-radius: 0;
+      font-size: 15px;
+      color: #323233;
+      padding-left: 24px !important;
+      height: 40px !important;
+      line-height: 40px !important;
+
+      &:hover {
+        background-color: rgba(64, 104, 212, 0.05) !important;
+      }
+
+      &.ant-menu-item-selected {
+        background-color: rgba(64, 104, 212, 0.05) !important;
+        color: #4068d4 !important;
+
+        &::before {
+          background-color: #4068d4;
+        }
+      }
+
+      .anticon {
+        font-size: 14px !important;
+      }
+    }
+
+    .ant-menu-submenu-inline{
+      .ant-menu-item{
+        padding-left: 48px !important;
+      }
+    }
+
+    .ant-menu-submenu-title {
+      width: 100% !important;
+      margin: 0;
+      border-radius: 0;
+      font-size: 15px;
+      color: #323233;
+      padding-left: 24px !important;
+      padding-right: 10px !important;
+      height: 40px !important;
+      line-height: 40px !important;
+
+      &:hover {
+        background-color: rgba(64, 104, 212, 0.05) !important;
+      }
+
+      .anticon {
+        font-size: 14px !important;
+      }
+    }
+
+    .ant-menu-title-content {
+      margin-left: 10px !important;
+      line-height: 53px !important;
+    }
+    .ant-menu-submenu-arrow {
+      width: 10px !important;
+    }
+
+    .ant-menu-submenu-open {
+      .ant-menu-submenu-title {
+        color: #4068d4;
+      }
+    }
+  }
+
+  .document-content {
+    padding-left: 300px;
+    padding-right: 300px;
+    flex: 1;
+    background: #fff;
+    min-height: calc(100vh - 76px);
+    overflow: auto;
+
+    .content-wrapper {
+      // 全局标题样式
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        color: #262626;
+        font-weight: 600;
+        line-height: 1.4;
+        margin-bottom: 16px;
+      }
+
+      h1 {
+        font-size: 32px;
+        margin-bottom: 8px;
+
+        .anticon {
+          margin-right: 8px;
+          color: #1890ff;
+        }
+      }
+
+      h2 {
+        font-size: 24px;
+        margin-top: 32px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #e8e8e8;
+      }
+      h3 {
+        font-size: 20px;
+        margin-top: 24px;
+      }
+
+      h4 {
+        font-size: 16px;
+        margin-top: 20px;
+      }
+
+      // 全局段落样式
+      p {
+        color: #595959;
+        line-height: 1.6;
+        margin-bottom: 16px;
+        font-size: 16px;
+      }
+
+      // 全局列表样式
+      ul,
+      ol {
+        color: #595959;
+        line-height: 1.6;
+        margin-bottom: 16px;
+        padding-left: 20px;
+
+        li {
+          margin-bottom: 4px;
+          font-size: 15px;
+        }
+      }
+
+      // 全局代码样式
+      code {
+        background: #f6f8fa;
+        padding: 2px 4px;
+        border-radius: 3px;
+        font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+        font-size: 14px;
+        color: #d73a49;
+      }
+
+      pre {
+        background: #f6f8fa;
+        border: 1px solid #e1e4e8;
+        border-radius: 6px;
+        padding: 16px;
+        margin: 16px 0;
+        overflow-x: auto;
+
+        code {
+          background: transparent;
+          padding: 0;
+          color: #24292e;
+          font-size: 14px;
+        }
+      }
+
+      // 全局表格样式
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 16px 0;
+
+        th,
+        td {
+          border: 1px solid #e8e8e8;
+          padding: 8px 12px;
+          text-align: left;
+          font-size: 15px!important;
+        }
+
+        th {
+          background: #fafafa;
+          font-weight: 600;
+          color: #262626;
+        }
+
+        td {
+          color: #595959;
+        }
+
+        tr:nth-child(even) {
+          background: #fafafa;
+        }
+      }
+
+      // 全局链接样式
+      a {
+        color: #1890ff;
+        text-decoration: none;
+
+        &:hover {
+          color: #40a9ff;
+          text-decoration: underline;
+        }
+      }
+
+      // 页面描述样式
+      .page-description {
+        font-size: 16px;
+        color: #8c8c8c;
+        margin: 0 0 32px 0;
+        line-height: 1.6;
+      }
+
+      // Ant Design 组件样式调整
+      .ant-card {
+        margin-bottom: 24px;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+        .ant-card-head {
+          border-bottom: 1px solid #e8e8e8;
+
+          .ant-card-head-title {
+            font-weight: 600;
+            color: #262626;
+          }
+        }
+      }
+
+      .ant-alert {
+        border-radius: 6px;
+        margin-bottom: 24px;
+      }
+
+      .ant-tabs {
+        .ant-tabs-tab {
+          font-weight: 500;
+
+          &.ant-tabs-tab-active {
+            color: #1890ff;
+            font-weight: 600;
+          }
+        }
+      }
+
+      .ant-descriptions {
+        .ant-descriptions-item-label {
+          font-weight: 600;
+          color: #262626;
+        }
+
+        .ant-descriptions-item-content {
+          color: #595959;
+        }
+      }
+    }
+  }
+
+  // 自定义展开图标样式
+  .custom-expand-icon {
+    display: inline-block;
+    font-size: 12px;
+  }
+}

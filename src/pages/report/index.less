@@ -1,0 +1,184 @@
+.report-page {
+  font-size: 14px;
+  color: #fff;
+  width: 100%;
+  min-height: 100vh;
+  padding: 16px;
+  background-image: url(https://saas-2-min-pro.oss-cn-hangzhou.aliyuncs.com/images/hospital-app/minipro/agent/mirror/test/bg.png);
+  .report-page-section {
+    background: rgba(54, 69, 126, 0.46);
+    border-radius: 4px;
+    // padding: 12px;
+    .report-page-header {
+      font-size: 15px;
+      color: #ffffff;
+      font-weight: 500;
+      //   height: 74px;
+      background: linear-gradient(270deg, rgba(70, 132, 255, 0.23) 0%, rgba(255, 255, 255, 0.08) 100%);
+      //   opacity: 0.5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 80px 12px 12px;
+      position: relative;
+      border: none;
+      outline: none;
+      overflow: hidden;
+      // 三角形 覆盖在右边的
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 0 0 44px 40px;
+        border-color: transparent transparent #273464 transparent;
+        z-index: 1;
+      }
+    }
+  }
+  .report-page-section + .report-page-section {
+    margin-top: 12px;
+  }
+  .tongue-item-imgs {
+    display: flex;
+    justify-content: space-around;
+  }
+  .tongue-item {
+    width: 160px;
+    height: 160px;
+    border-radius: 4px;
+    text-align: center;
+    margin: 12px auto;
+    img {
+      width: 100%;
+      height: 100%;
+      border-radius: 4px;
+    }
+  }
+  .tongue-item-results {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 16px;
+    background: #293663;
+    padding: 6px 12px 0 12px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    .tongue-item-result {
+      white-space: pre-wrap;
+      flex: 50% 0 0;
+      padding-bottom: 6px;
+    }
+  }
+  .tongue-item-constitution{
+    padding: 0 16px 12px 16px;
+  }
+  .ant-empty-image img{
+    opacity: 0.3;
+  }
+  .ant-empty-description{
+    color: #fff;
+  }
+  .audio-item {
+    text-align: center;
+    margin: 12px 0;
+    height: 40px;
+    audio {
+      width: 90%;
+      height: 100%;
+    }
+  }
+  /* ===== 脉诊区块样式，保持与整体风格一致 ===== */
+  .pulse-detail-wrap {
+    padding: 12px 12px 4px 12px;
+    font-size: 14px;
+    color: #fff;
+  }
+  .pulse-detail-charts {
+    margin-bottom: 12px;
+    .pulse-detail-chart-head {
+      margin: 0 0 8px 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: #66a3fc; /* 与雷达图外圈配色呼应 */
+    }
+    .pulse-detail-chart {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+      background: rgba(41, 54, 99, 0.5); /* 与.section 背景协调 */
+      border-radius: 4px;
+      overflow: hidden;
+      .pulse-detail-chart-title {
+        margin: 0 10px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #ffffff;
+        white-space: nowrap;
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        opacity: 0.9;
+      }
+      /* ReactECharts 容器由行内高宽控制，这里仅预留 */
+    }
+  }
+  /* 表格统一样式 */
+  .pulse-table-wrap {
+    overflow-x: auto;
+    // padding: 0 12px 12px 12px;
+  }
+  .pulse-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid rgba(234, 239, 255, 0.15);
+    color: #fff;
+    th,
+    td {
+      padding: 8px;
+      text-align: center;
+      border: 1px solid rgba(234, 239, 255, 0.15);
+    }
+    thead {
+      background: rgba(102, 163, 252, 0.15);
+      th {
+        font-weight: 600;
+        color: #eaf0ff;
+        border: none;
+      }
+    }
+    tbody {
+      tr:nth-child(odd) {
+        background: rgba(255, 255, 255, 0.03);
+      }
+    }
+  }
+  .pulse-detail-analysis-head{
+    margin: 8px 0;
+    font-size: 15px;
+    font-weight: 800;
+    color: #4068d4;
+  }
+  .pulse-detail-analysis-title{
+    margin: 16px 0 8px 0;
+    font-size: 15px;
+    font-weight: 800;
+    color: #fff;
+  }
+  .report-page-footer{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 32px;
+    margin-top: 16px;
+    font-size: 15px;
+    color: #ffffff;
+    text-align: center;
+    background: rgba(50, 126, 255, 0.58);
+    border-radius: 42px;
+  }
+}

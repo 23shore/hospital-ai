@@ -1,0 +1,86 @@
+.login-dialog {
+  .ant-modal-content {
+    padding: 0 !important;
+    border-radius: 16px;
+  }
+  .login-dialog-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .img-wrap {
+    width: 456px;
+    height: 460px;
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .content {
+    flex: 1;
+    margin: 64px;
+    .login-title {
+      margin-bottom: 16px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .ant-input {
+      height: 52px;
+      background-color: #f2f2f2;
+      border: none;
+    }
+
+    .ant-input:focus {
+      border: none !important;
+      box-shadow: none !important;
+      background-color: #f2f2f2 !important;
+    }
+
+    .ant-input-affix-wrapper {
+      &:focus {
+        border: none !important;
+        box-shadow: none !important;
+        background-color: #f2f2f2 !important;
+      }
+    }
+
+    .ant-input-status-error {
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    .ant-input-group-addon {
+      height: 52px;
+      background-color: #f2f2f2;
+      border: none;
+      .btn {
+        color: #3d3d3d;
+      }
+    }
+
+    .ant-divider {
+      height: 20px;
+    }
+
+    .btn-submit {
+      height: 44px;
+    }
+
+    .agreement-wrap {
+      margin-top: 16px;
+      color: #9e9e9e;
+      .ant-checkbox-wrapper {
+        color: #9e9e9e;
+        span {
+          padding-inline-end: 0;
+        }
+      }
+
+      // .highlight {
+      //   color: #4068d4;
+      //   cursor: pointer;
+      // }
+    }
+  }
+}

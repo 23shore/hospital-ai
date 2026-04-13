@@ -1,0 +1,98 @@
+.image-cropper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #000;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+
+  .cropper-container {
+    flex: 1;
+    position: relative;
+    background: #000;
+  }
+
+  /* 扫描动画样式 */
+  .scan-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 8;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .scan-ellipse {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 400px;
+    margin-left: -150px;
+    margin-top: -200px;
+    overflow: hidden;
+  }
+
+  .scan-cover-top,
+  .scan-cover-bottom {
+    position: absolute;
+    right: 0;
+    left: 0;
+    z-index: 2;
+  }
+
+  .scan-cover-top {
+    top: 0;
+  }
+
+  .scan-cover-bottom {
+    bottom: 0;
+  }
+
+  .scan-line {
+    position: absolute;
+    left: 0;
+    z-index: 3;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent 0%, #D35905 50%, transparent 100%);
+  }
+
+  /* 去除底部缩放条 */
+
+  .cropper-footer {
+    display: flex;
+    padding: 20px;
+    gap: 15px;
+    background: transparent; /* 去除白色背景 */
+
+    .btn-cancel,
+    .btn-confirm {
+      flex: 1;
+      height: 44px;
+      border-radius: 44px; /* 圆角加大 */
+      font-size: 16px;
+      font-weight: 500;
+     
+    }
+
+    .btn-cancel {
+      background: transparent;
+      border: 1px solid #D35905; /* 次要按钮边框颜色 */
+      color: #D35905; /* 次要按钮文字颜色 */
+    }
+
+    .btn-confirm {
+      background: #D35905; /* 主要按钮背景 */
+      border: 1px solid #D35905;
+      color: #fff!important; /* 主要按钮文字颜色 */
+      background-color: #D35905!important;
+      border-color: #D35905!important;
+    }
+  }
+}
+

@@ -1,0 +1,290 @@
+.aiGuideMedicalWrap {
+  flex: 1;
+  .mainCom {
+    height: 100%;
+    width: calc(85% + 20px);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .topCom {
+      flex: 1;
+      padding-left: 10px;
+      padding-right: 10px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      .welcomeTitle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 14px;
+        padding-bottom: 12px;
+        color: rgba(28, 28, 30, 0.61);
+        img {
+          width: 168px;
+        }
+      }
+      .chat-list {
+        min-height: 500px;
+        overflow: auto;
+        .chat-top-welcome {
+          font-size: 14px;
+          color: #1c1c1e;
+          text-align: center;
+          .title {
+            font-weight: 500;
+            font-size: 18px;
+            color: #3d2521;
+            padding: 12px 0 8px;
+          }
+          .desc {
+            font-size: 14px;
+            color: #1c1c1e;
+            line-height: 28px;
+          }
+          .guide-init {
+            width: 677px;
+            margin: 28px auto 12px;
+            background: linear-gradient(180deg, #ffffff 8.57%, #ffffff 100%);
+            box-shadow: 0px 4px 10px 0px rgba(12, 41, 93, 0.0902);
+            border-radius: 8px;
+          }
+        }
+        .content-wrap {
+          width: 100%;
+
+          .user-bubble {
+            .ant-bubble-content {
+              width: calc(100% - 60px);
+              display: flex;
+              justify-content: flex-end;
+              .markdown-body-wrap {
+                flex: 1;
+                max-width: calc(100% - 60px);
+                text-align: right;
+                .markdown-body {
+                  display: inline-block;
+                  position: relative;
+                  text-align: left;
+                }
+              }
+            }
+            &.lingShan {
+              .ant-bubble-content {
+                .markdown-body-wrap {
+                  .input-body {
+                    .input-btns {
+                      .ant-btn-default {
+                        background: rgba(63, 93, 255, 0.1);
+                      }
+                    }
+                  }
+                }
+              }
+            }
+            &.suShan {
+              .ant-bubble-content {
+                .markdown-body-wrap {
+                  .input-body {
+                    .input-btns {
+                      .ant-btn-default {
+                        background: rgb(237 247 246);
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          .robot-bubble {
+            .ant-bubble-content {
+              padding: 0;
+            }
+            .markdown-body {
+              display: inline-block;
+            }
+            .answer-content {
+              border-radius: 8px;
+              &.lingShan {
+                .left-wrap {
+                  padding: 16px 16px 12px;
+                  border-radius: 8px;
+                  background: rgba(95, 111, 255, 0.06);
+                }
+              }
+              &.suShan {
+                .left-wrap {
+                  padding: 12px 16px;
+                  border-radius: 8px;
+                  background: rgba(4, 138, 104, 0.06);
+                }
+              }
+              .left-title {
+                font-weight: 700;
+                font-size: 16px;
+                color: #1c1c1e;
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                img {
+                  width: 22px;
+                  height: 22px;
+                }
+              }
+              .left-depts {
+                background-color: #fff;
+                padding: 12px 16px;
+                border-radius: 8px;
+                margin-top: 12px;
+                min-width: 400px;
+                .item-name {
+                  font-size: 16px;
+                  color: #1c1c1e;
+                }
+                .item-sub {
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  padding-top: 4px;
+                  font-size: 14px;
+                  color: rgba(28, 28, 30, 0.6);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    .bottomCom {
+      padding-left: 10px;
+      padding-right: 10px;
+
+      .quitRoomBtn {
+        border: 1px solid #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 16px;
+        border-radius: 8px;
+        .left {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          img {
+            width: 20px;
+            height: 20px;
+          }
+        }
+        .ant-btn-link {
+          padding: 0 16px;
+          border-radius: 24px;
+        }
+        &.lingShan {
+          background: linear-gradient(180deg, #f1f5ff 0%, rgba(255, 255, 255, 0) 50%, #f4f6ff 100%);
+          .ant-btn-link {
+            background: rgba(186, 205, 255, 0.1686);
+          }
+        }
+        &.suShan {
+          background: linear-gradient(180deg, #f3fdfa 5%, rgba(255, 255, 255, 0) 50%, rgba(4, 138, 104, 0.06) 100%);
+          .ant-btn-link {
+            background: rgba(222, 222, 222, 0.35);
+          }
+        }
+      }
+
+      .send-input {
+        position: relative;
+        padding: 16px 0;
+        .has-file {
+          .ant-sender-content {
+            .ant-sender-input {
+              height: 60px !important;
+              min-height: 60px !important;
+              max-height: 60px !important;
+            }
+          }
+        }
+        .ant-sender-actions-list {
+          .self-send-btn {
+            .ant-sender-actions-btn-disabled {
+              color: #fff;
+              opacity: 0.45;
+              cursor: pointer;
+              &:hover {
+                opacity: 0.35;
+              }
+            }
+            &.suShan {
+              .ant-sender-actions-btn-disabled {
+                border-color: #54b58e;
+                background: #54b58e;
+              }
+            }
+            &.lingShan {
+              .ant-sender-actions-btn-disabled {
+                border-color: #006ff9;
+                background: #006ff9;
+              }
+            }
+          }
+        }
+        .btn-wrap {
+          position: absolute;
+          left: 16px;
+          bottom: 32px;
+          z-index: 2;
+          .model-btn {
+            height: 28px;
+            &.active {
+              border-color: transparent;
+              background-color: rgba(186, 212, 255, 0.24);
+              color: #1c1c1e;
+            }
+          }
+        }
+        .ant-sender-content {
+          .ant-sender-input {
+            margin-bottom: 32px;
+          }
+        }
+        .header-wrap {
+          padding: 16px;
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          .header-item {
+            img {
+              width: 32px;
+            }
+          }
+        }
+        .ant-sender-prefix {
+          position: absolute;
+          right: 56px;
+          bottom: 11px;
+          z-index: 6;
+        }
+      }
+    }
+  }
+  // 所有滚动条样式写成苹果电脑浏览器那种样式的
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+}

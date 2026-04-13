@@ -1,0 +1,373 @@
+.mirrorColorPalettePage {
+  min-height: 100vh;
+  background: #F7F5F3;
+  padding: 0 0 100px;
+  box-sizing: border-box;
+
+  .topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 10px 10px;
+    background: #FCF7E9;
+
+    .backIcon,
+    .moreIcon {
+      font-size: 20px;
+      color: #3d2521;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 50%;
+      transition: background-color 0.2s;
+
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.05);
+      }
+    }
+
+    .moreIcon {
+      visibility: hidden;
+    }
+
+    .pageTitle {
+      font-size: 18px;
+      font-weight: 600;
+      color: #3d2521;
+    }
+  }
+
+  .mainCard {
+    margin: 16px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+
+    .sectionTitle {
+      font-size: 18px;
+      color: #1c1c1e;
+      margin-bottom: 12px;
+    }
+
+    .imageRow {
+      display: flex;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      background-color: #f4f4f4;
+    }
+
+    .imageCard {
+      flex: 1;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .imageLabel {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .imagePreview {
+      width: 100%;
+      height: 200px;
+      border-radius: 16px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #EBEDE8;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .imagePreview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .placeholderText {
+      color: #b3a18c;
+      font-size: 14px;
+      text-align: center;
+      padding: 0 16px;
+      font-weight: 400;
+    }
+
+    .defaultTag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 6px 12px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #d35905 0%, #b14b03 100%);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(211, 89, 5, 0.3);
+    }
+
+    .uploadButton {
+      display: flex;
+      justify-content: center;
+      margin-top: 16px;
+
+      .ant-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        height: 48px;
+        padding: 0 28px;
+        border-radius: 24px;
+        background: linear-gradient(135deg, #fff4eb 0%, #fff1e4 100%);
+        color: #d35905;
+        border: 2px solid #f0c1a0;
+        box-shadow: 0 4px 16px rgba(211, 89, 5, 0.15);
+        font-weight: 600;
+        font-size: 16px;
+        transition: all 0.3s ease;
+
+        .anticon {
+          font-size: 18px;
+        }
+
+        &:hover,
+        &:focus {
+          transform: translateY(-2px);
+          box-shadow: 0 6px 20px rgba(211, 89, 5, 0.2);
+          background: linear-gradient(135deg, #fff1e4 0%, #ffece0 100%);
+          border-color: #e7b28f;
+        }
+      }
+    }
+  }
+
+  .controlPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .controlItem {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      &.rowControl {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .itemHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #1c1c1e;
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      .itemBody {
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: space-between;
+
+        .sliderControl {
+          flex: 1;
+          margin: 0 12px;
+        }
+      }
+
+      .customRange {
+        width: 100%;
+        height: 8px;
+        border-radius: 999px;
+        outline: none;
+        -webkit-appearance: none;
+        background: #e9f4ff;
+        transition: background 0.2s ease;
+        cursor: pointer;
+      }
+
+      .customRange::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #d35905;
+        border: none;
+        box-shadow: 0 0 0 6px rgba(211, 89, 5, 0.15);
+        cursor: pointer;
+        margin-top: -8px;
+      }
+
+      .customRange::-moz-range-thumb {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #d35905;
+        border: none;
+        box-shadow: 0 0 0 6px rgba(211, 89, 5, 0.15);
+        cursor: pointer;
+      }
+
+      .customRange::-ms-thumb {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #d35905;
+        border: none;
+        box-shadow: 0 0 0 6px rgba(211, 89, 5, 0.15);
+        cursor: pointer;
+      }
+
+      .customRange::-webkit-slider-runnable-track {
+        height: 8px;
+        border-radius: 999px;
+      }
+
+      .customRange::-moz-range-track {
+        height: 8px;
+        border-radius: 999px;
+      }
+
+      .customRange::-ms-track {
+        height: 8px;
+        border-radius: 999px;
+        border: none;
+        background: transparent;
+      }
+
+      .itemMarker {
+        color: #8a8a8a;
+        font-size: 14px;
+        font-weight: 400;
+      }
+
+      .itemFooter {
+        text-align: right;
+        color: #8a8a8a;
+        font-size: 14px;
+        font-weight: 400;
+      }
+
+      .rangeRow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .sliderControl,
+      .controlSlider {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .itemMarker,
+      .itemFooter {
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+
+    .ant-radio-button-wrapper {
+      min-width: 100px;
+      height: 44px;
+      border-radius: 22px;
+      border: 2px solid #e8e8eb;
+      color: #3d2521;
+      background: #ffffff;
+      font-weight: 500;
+      margin-left: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      transition: all 0.3s ease;
+
+      &:first-child {
+        margin-left: 0;
+      }
+
+      &:hover {
+        border-color: #d35905;
+        color: #d35905;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(211, 89, 5, 0.1);
+      }
+    }
+
+    .ant-radio-checked .ant-radio-inner {
+      background: #B57346 !important;
+      border-color: #B57346 !important;
+    }
+
+    .ant-radio-button-wrapper-checked {
+      background: #B57346 !important;
+      border-color: #B57346 !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 16px rgba(181, 115, 70, 0.3) !important;
+    }
+  }
+
+  .actionFooter {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 16px 20px 16px;
+    background: #ffffff;
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+  }
+
+  .outlineBtn,
+  .solidBtn {
+    flex: 1;
+    height: 56px;
+    border-radius: 28px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .outlineBtn {
+    background: rgba(255, 255, 255, 0.9);
+    color: #d35905 !important;
+    border: 1px solid #d35905 !important;
+    box-shadow: 0 4px 16px rgba(211, 89, 5, 0.1);
+
+    &:hover {
+      background: #d35905;
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(211, 89, 5, 0.2);
+    }
+  }
+
+  .solidBtn {
+    background: linear-gradient(135deg, #d35905 0%, #b14b03 100%);
+    border: 2px solid #d35905;
+    color: #ffffff;
+    box-shadow: 0 4px 16px rgba(211, 89, 5, 0.3);
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(211, 89, 5, 0.4);
+    }
+  }
+}

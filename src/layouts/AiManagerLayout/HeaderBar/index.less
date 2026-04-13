@@ -1,0 +1,33 @@
+.header-bar-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .sysLogo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    img {
+      width: 58px;
+      height: 58px;
+    }
+    div {
+      font-size: 36px;
+      color: #1c1c1e;
+      font-family: 'PangMenFont'; /* 自定义字体名称 */
+    }
+  }
+  .options {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    .msg,
+    .login-out {
+      width: 16px;
+      cursor: pointer;
+    }
+    .user {
+      width: 24px;
+      cursor: pointer;
+    }
+  }
+}

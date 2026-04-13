@@ -1,0 +1,63 @@
+.workspace-card-wrap {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 16px;
+  gap: 12px;
+  background-color: #f6f7fb;
+  height: 100%;
+  .workspace-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .workspace-card-header-left {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+    }
+    .workspace-card-header-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 24px;
+      span {
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 22px;
+        color: #4684ff;
+      }
+    }
+    .workspace-card-header-text {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 22px;
+      color: #1c1c1e;
+    }
+  }
+  .workspace-card-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    span {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22px;
+      color: #1c1c1e;
+    }
+  }
+  .workspace-card-refuse {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #ea4646;
+
+    // 一行省略
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+}

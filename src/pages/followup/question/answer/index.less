@@ -1,0 +1,40 @@
+.answer {
+    &-container {
+        padding: 20px 24px 0 ;
+        height: calc(100% - 20px);
+        display: flex;
+        flex-direction: column;
+
+        .ant-spin-container{
+            height: 100%;
+        }
+
+        .ant-spin-nested-loading {
+            // height: 100%;
+            flex: 1;
+            min-height: 0;
+        }
+    }
+
+    &-main {
+        height: 100%;
+        flex: 1;
+        background-color: #ffffff;
+        border-radius: 12px;
+        display: flex;
+        flex-direction: column;
+        min-height: 490px;
+    }
+
+    &-info {
+        padding: 16px;
+    }
+
+    &-footer {
+        // padding: 16px;
+        margin-top: 16px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

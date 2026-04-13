@@ -1,0 +1,87 @@
+.add-tag-modal-title {
+    font-size: 20px;
+    color: #3D2521;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.add-tag-modal-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-top: 20px;
+    padding-top: 20px;
+    // border-top: 1px solid #f0f0f0;
+    
+    .add-tag-modal-footer-cancel{
+        width: 120px;
+        height: 40px;
+        background: #F5F9FF;
+        border-radius: 4px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        border: none;
+        color: #666;
+        
+        &:hover {
+            background: #E6F0FF;
+        }
+    }
+    
+    .add-tag-modal-footer-confirm{
+        width: 120px;
+        height: 40px;
+        background: #FF6767;
+        border-radius: 4px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        font-size: 16px;
+        border: none;
+        
+        &:hover {
+            background: #FF5252;
+        }
+        
+        &:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+    }
+}
+.add-tag-modal-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    .add-tag-modal-tag{
+    //    flex: 1;
+    }
+}
+
+// 标签分组样式
+.tag-group {
+    margin-bottom: 20px;
+    
+    .tag-group-title {
+        font-size: 16px;
+        font-weight: 500;
+        color: #1C1C1E;
+        margin-bottom: 12px;
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .tag-checkbox {
+        margin-bottom: 8px;
+        
+        .ant-checkbox-wrapper {
+            font-size: 14px;
+            color: #333;
+        }
+    }
+}

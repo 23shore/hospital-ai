@@ -1,0 +1,421 @@
+// 首页
+.home-wrap {
+  padding-top:76px;
+  .banner-wrap {
+    .banner-item {
+      height: 927px;
+
+      .banner-content {
+        width: 100%;
+        height: 100%;
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        .banner-content-text {
+          width: 754px;
+          padding-top: 309px;
+          .banner-content-title {
+            font-size: 36px;
+            color: #363637;
+          }
+          .banner-content-desc {
+            font-size: 24px;
+            color: #363637;
+            margin-top: 36px;
+            line-height: 34px;
+                  }
+      }
+    }
+  }
+
+}
+
+  // 三个领域构建能力
+  .block-wrap-1 {
+    padding-top: 80px;
+    padding-bottom: 110px;
+    background-size: 100% auto;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    .flex-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 90px;
+
+      .left-menu-list {
+        width: 260px;
+        height: 654px;
+        background: #f0f6ff;
+        border-radius: 16px;
+        padding-top: 50px;
+        margin-right: 19px;
+        .left-menu-item {
+          width: 260px;
+          height: 92px;
+          line-height: 92px;
+          background: #f0f6ff;
+          font-size: 28px;
+          color: #000000;
+          font-weight: bold;
+          text-align: center;
+          cursor: pointer;
+
+          &:hover {
+            background: linear-gradient(90deg, #166dff 0%, #cbdbff 99%);
+            color: #fff;
+          }
+
+          &.active {
+            background: linear-gradient(90deg, #166dff 0%, #cbdbff 99%);
+            color: #fff;
+          }
+        }
+      }
+
+      .right-box-content {
+        position: relative;
+        width: 921px;
+        height: 654px;
+        box-sizing: border-box;
+        padding: 40px 28px;
+        background: #f0f6ff;
+        border-radius: 16px;
+
+        .right-img {
+          width: 261px;
+          height: 247px;
+          position: absolute;
+          bottom: 0;
+          right: 0;
+        }
+
+        .right-box-content-item {
+          padding: 40px 0;
+
+          .right-box-content-item-title {
+            font-size: 28px;
+            color: #1c1c1e;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+
+            .gou-icon {
+              width: 28px;
+              height: 22px;
+              margin-right: 13px;
+            }
+          }
+
+          .right-box-content-item-desc {
+            font-size: 24px;
+            color: #727273;
+            > div {
+              margin-top: 20px;
+            }
+          }
+        }
+
+        .fg-line {
+          width: 656px;
+          border: 1px dashed #d8d8d8;
+        }
+      }
+    }
+  }
+
+  // 实践课程及沙盘
+  .block-wrap-2 {
+    background: linear-gradient(180deg, #eff5ff 0%, rgba(239, 245, 255, 0.66) 100%);
+    padding-top: 96px;
+    padding-bottom: 52px;
+    .box-content {
+      width: 1624px;
+      height: 772px;
+      background: linear-gradient(203deg, rgba(255, 255, 255, 0.5) 33%, #ffffff 100%);
+      border-radius: 82px;
+      border: 3px solid #ffffff;
+      margin: 0 auto;
+      margin-top: 90px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .left-wrap {
+        display: flex;
+
+        .progress-bar {
+          width: 10px;
+          height: 534px;
+          background: #d8d8d8;
+          border-radius: 42px;
+          position: relative;
+
+          .active-bar {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            height: 267px;
+            border-radius: 42px;
+            background-color: #2e65ff;
+
+            &.a0{
+              top:0;
+            }
+
+            &.a1{
+              top:267px;
+            }
+          }
+        }
+
+        .left-text-wrap {
+          width: 500px;
+          margin-left: 40px;
+          margin-top: -30px;
+
+          .left-text-item {
+            cursor: pointer;
+            &:nth-child(2) {
+              margin-top: 50px;
+            }
+          }
+
+          .title {
+            font-size: 40px;
+            color: #979797;
+            font-family: 'PangMenFont';
+
+            &.active {
+              font-size: 56px;
+              color: #1c1c1e;
+            }
+          }
+
+          .text {
+            margin-top: 16px;
+            font-size: 24px;
+            color: #1c1c1e;
+            line-height: 42px;
+          }
+        }
+      }
+
+      .right-img-wrap {
+        width: 628px;
+        height: 620px;
+        background: rgba(187, 205, 255, 0.1686);
+        border-radius: 20px;
+        margin-left: 23px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .right-img-1 {
+          width: 325px;
+          height: 462px;
+        }
+        .right-img-2 {
+          width: 579.2px;
+          height: 426.4px;
+        }
+      }
+    }
+  }
+
+  // 平台特色
+  .block-wrap-3 {
+    background: linear-gradient(180deg, #eff5ff 0%, rgba(239, 245, 255, 0.66) 100%);
+    padding-top: 80px;
+    padding-bottom: 110px;
+
+    .box-wrap {
+      margin-top: 40px;
+      margin-left: auto;
+      margin-right: auto;
+      width: 1200px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      .box-item {
+        width: 573px;
+        height: 337px;
+        box-sizing: border-box;
+        border-radius: 16px;
+        cursor: pointer;
+        background-color: #fff;
+        display: inline-block;
+        margin-top: 50px;
+        padding: 32px;
+        position: relative;
+
+        &:hover {
+          outline: 2px solid #0162ff;
+        }
+
+        
+
+        .img {
+          width: 200px;
+          height: 200px;
+          position: absolute;
+          bottom: 68px;
+          right: 0;
+        }
+        .box-title {
+          font-size: 36px;
+          color: #1c1c1e;
+          font-weight: bold;
+        }
+
+        .box-text {
+          margin-top: 26px;
+          width: 332px;
+          font-size: 24px;
+          line-height: 38px;
+          color: #1c1c1e;
+        }
+      }
+    }
+  }
+
+  // 功能亮点
+  .block-wrap-4 {
+    background: linear-gradient(180deg, #f9fafb 0%, #f9fafb 98%);
+    padding-top: 80px;
+    padding-bottom: 100px;
+
+    .tabs {
+      width: 1200px;
+      margin-top: 90px;
+      margin-left: auto;
+      margin-right: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #d8d8d8;
+      .tab-item {
+        text-align: center;
+        position: relative;
+        width: 246px;
+        cursor: pointer;
+        .icon {
+          width: 57px;
+          height: 57px;
+        }
+        .text {
+          margin-top: 15px;
+          font-size: 28px;
+          color: #1c1c1e;
+          font-weight: bold;
+        }
+
+        &.active::after {
+          content: '';
+          display: inline-block;
+          width: 246px;
+          height: 3px;
+          background: #2174ff;
+          border-radius: 140px;
+          position: absolute;
+          bottom: -20px;
+          left: 0;
+        }
+      }
+    }
+
+    .text-content {
+      width: 1200px;
+      height: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      .text {
+        margin-top: 50px;
+        font-size: 24px;
+        color: #1c1c1e;
+      }
+
+      .box-img {
+        width: calc(100% + 30px);
+        margin-top: 20px;
+        margin-left: -15px;
+      }
+    }
+  }
+
+  // 技术优势
+  .block-wrap-5 {
+    padding-top: 80px;
+    padding-bottom: 105px;
+    box-sizing: border-box;
+    height: 1080px;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    .big-title {
+      span {
+        color: #fff !important;
+      }
+    }
+
+    .box-wrap {
+      width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      .box-item {
+        margin-top: 80px;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 74px;
+        box-sizing: border-box;
+        width: 393px;
+        height: 320px;
+        background: rgba(255, 255, 255, 0.16);
+        border-radius: 12px;
+        position: relative;
+
+        &:nth-child(4){
+          margin-left: 201px;
+        }
+        &:nth-child(5){
+          margin-right: 201px;
+        }
+
+        .icon_s {
+          top: -50px;
+          left: 50%;
+          transform: translateX(-50%);
+          position: absolute;
+          width: 100px;
+          height: 100px;
+        }
+
+        .box-item-title {
+          font-size: 32px;
+          color: #ffffff;
+          text-align: center;
+        }
+
+        .box-item-text {
+          margin-top: 16px;
+          font-size: 22px;
+          color: #ffffff;
+          line-height: 42px;
+        }
+      }
+    }
+  }
+}

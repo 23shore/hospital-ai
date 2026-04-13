@@ -1,0 +1,56 @@
+.sample-data-card {
+  width: 100%;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px 0px rgba(12, 41, 93, 0.0902);
+  box-sizing: border-box;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  height: 108px;
+  &.lingShan {
+    background-image: url('@/assets/image/AIChat/blue-theme/bgSampleData.png');
+  }
+  &.suShan {
+    background-image: url('@/assets/image/AIChat/green-theme/bgSampleData.png');
+  }
+  .sample-data-card-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    .sample-data-card-title {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 8px;
+      img {
+        width: 16px;
+        height: 16px;
+      }
+      span {
+        color: #323233;
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: bold;
+      }
+    }
+    .sample-data-card-download {
+      width: 28px;
+      height: 28px;
+      img {
+        width: 28px;
+        height: 28px;
+      }
+    }
+  }
+  .sample-data-card-content {
+    margin-top: 12px;
+    color: #979797;
+    font-size: 12px;
+    line-height: 18px;
+    white-space: pre-wrap;
+  }
+}

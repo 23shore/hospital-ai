@@ -1,0 +1,160 @@
+.siteFomrModal {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6392);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  &.show {
+    display: flex;
+  }
+  &.hide {
+    display: none;
+  }
+  .main {
+    width: 1250px;
+    background: #fff;
+    border-radius: 24px;
+    display: flex;
+    position: relative;
+    transform: scale(0.8);
+    .close {
+      position: absolute;
+      right: -40px;
+      top: -26px;
+      cursor: pointer;
+      .anticon {
+        font-size: 32px;
+        color: #cdcdcd;
+      }
+    }
+    .left {
+      flex: 1;
+      width: 510px;
+      min-height: 740px;
+      padding: 70px 46px 0;
+      .tabs {
+        padding-bottom: 16px;
+        margin-bottom: 30px;
+        display: flex;
+        align-items: center;
+        position: relative;
+        .tab {
+          font-weight: 500;
+          font-size: 32px;
+          color: #999;
+          cursor: pointer;
+          padding-right: 66px;
+          &.active {
+            color: #333;
+          }
+        }
+        .activeLine {
+          width: 63px;
+          height: 6px;
+          background: #d35905;
+          border-radius: 23px;
+          position: absolute;
+          bottom: 0;
+          transition: all 0.3s ease-in-out;
+          &.activeLine_0 {
+            left: 0;
+          }
+          &.activeLine_1 {
+            left: 130px;
+          }
+        }
+      }
+
+      .ant-form-item {
+        border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+        padding: 20px 0;
+        margin-bottom: 0;
+        .ant-form-item-label {
+          label {
+            font-weight: 500;
+            font-size: 16px;
+            color: #888888 !important;
+          }
+
+          > label.ant-form-item-required::before {
+            display: none;
+          }
+        }
+        .ant-input-outlined,
+        .ant-input-outlined:focus {
+          box-shadow: none !important;
+          border-color: transparent !important;
+        }
+        .ant-input {
+          padding-left: 0;
+          font-size: 16px;
+        }
+        .ant-form-item-control-input-content {
+          position: relative;
+        }
+        .minInput {
+          width: 60%;
+        }
+        .numcode {
+          width: 140px;
+          height: 74px;
+          background-color: #eee;
+          position: absolute;
+          right: 0;
+          bottom: -8px;
+        }
+        .ant-form-item-explain {
+          position: relative;
+          .ant-form-item-explain-error {
+            position: absolute;
+            bottom: -14px;
+            left: 0;
+          }
+        }
+      }
+      .submitBtn {
+        background-color: #d35905;
+        border-color: #d35905;
+        color: #fff;
+        margin-top: 28px;
+        height: 64px;
+        &:hover {
+          background-color: #d35905;
+          border-color: #d35905;
+        }
+        span {
+          font-weight: 500;
+          font-size: 22px;
+          color: #ffffff;
+        }
+      }
+    }
+    .right {
+      width: 611px;
+      height: 740px;
+      img {
+        width: 611px;
+        height: 740px;
+        border-radius: 24px;
+      }
+    }
+  }
+
+  .miniMain {
+    .left {
+      min-height: 840px;
+    }
+    .ant-row {
+      .ant-col {
+        .ant-input,
+        label {
+          font-size: 24px !important;
+        }
+      }
+    }
+  }
+}

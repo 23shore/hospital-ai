@@ -1,0 +1,87 @@
+// 头部
+.header-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  height: 76px;
+  line-height: 76px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  .main-container {
+    width: 1545px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .left-wrap {
+    display: flex;
+    align-items: center;
+    .logo {
+      display: inline-block;
+      width: 57px;
+      height: 57px;
+      border-radius: 50%;
+      background-color: #eee;
+      margin-right: 16px;
+    }
+    .title {
+      font-size: 36px;
+      color: #1b4083;
+      font-family: 'PangMenFont';
+    }
+  }
+
+  .right-wrap {
+    display: flex;
+    align-items: center;
+    .menu-list {
+      display: flex;
+      align-items: center;
+      .menu-item {
+        margin-left: 89px;
+        font-size: 20px;
+        color: #121212;
+        cursor: pointer;
+
+        &.active {
+          color: #4068d4;
+        }
+
+        &:hover {
+          color: #4068d4;
+        }
+      }
+    }
+
+
+    .user-right-wrap{
+      display: flex;
+      align-items: center;
+      .user-avatar {
+        width: 31px;
+        height: 31px;
+        border-radius: 50%;
+        margin-left: 53px;
+        cursor: pointer;
+      }
+  
+      .mobile-text{
+        font-size: 18px;
+        color: #121212;
+        margin-left: 20px;
+      }
+
+      .logout-text{
+        font-size: 18px;
+        color: #121212;
+        margin-left: 20px;
+        cursor: pointer;
+      }
+    }
+   
+  }
+}

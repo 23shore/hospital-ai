@@ -1,0 +1,48 @@
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+  gap: 30px;
+  .nav-bar-item {
+    font-weight: 500;
+    font-size: 16px;
+    height: 46px;
+    line-height: 46px;
+    color: #737782;
+    &.active {
+      color: #d35905;
+      position: relative;
+      &::after {
+        content: '';
+        display: block;
+        width: 30px;
+        height: 2px;
+        background: #D35905;
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+    &.red {
+      color: #D35905;
+    }
+  }
+  .nav-bar-dot {
+    width: 7px;
+    height: 7px;
+    background: rgba(151, 151, 151, 0.15);
+    border-radius: 50%;
+    &.active {
+      width: 10px;
+      height: 10px;
+      background: rgba(151, 151, 151, 0.31);
+    }
+  }
+  .nav-bar-dot-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,43 @@
+.pureFormModal {
+  .ant-modal-content {
+    padding: 0 !important;
+    .ant-modal-close {
+      color: #fff;
+    }
+
+    .ant-modal-header {
+      padding: 14px 20px;
+      background-color: #4684ff;
+      .ant-modal-title {
+        color: #fff;
+      }
+    }
+
+    .ant-modal-body {
+      padding: 4px 20px 20px;
+      .ant-form-item {
+        margin-bottom: 16px;
+      }
+    }
+
+    .ant-modal-footer {
+      padding: 14px 20px;
+      border-top: 1px solid rgba(216, 216, 216, 0.4);
+    }
+  }
+
+  &.detailModal {
+    .ant-modal-content {
+      .ant-modal-body {
+        .ant-form-item {
+          .ant-form-item-label label {
+            height: 14px;
+          }
+          .ant-form-item-control-input {
+            min-height: 14px;
+          }
+        }
+      }
+    }
+  }
+}

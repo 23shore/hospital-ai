@@ -1,0 +1,59 @@
+.upload-prefix-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  .prefix-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    // 重置antd Upload组件的样式
+    .ant-upload {
+      display: block;
+      height: 32px;
+      background: transparent !important;
+      border: none !important;
+      padding: 0 !important;
+      line-height: 1 !important;
+
+      &:hover {
+        border: none !important;
+      }
+
+      &:focus {
+        outline: none !important;
+      }
+    }
+
+    // Upload组件被禁用时的样式
+    .ant-upload.ant-upload-disabled {
+      background: transparent !important;
+      cursor: not-allowed !important;
+
+      img {
+        opacity: 0.4;
+      }
+    }
+
+    img {
+      width: 32px;
+      height: 32px;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+      cursor: pointer;
+    }
+
+    // 当prefix-item有disabled类时，图片半透明显示
+    &.disabled {
+      cursor: not-allowed;
+
+      img {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+    }
+  }
+}

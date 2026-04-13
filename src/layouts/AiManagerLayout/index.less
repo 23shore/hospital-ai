@@ -1,0 +1,52 @@
+.ai-manager-page {
+  height: 100vh;
+  width: 100vw;
+  min-width: 1280px;
+  overflow-x: auto;
+  background: url(../../assets/image/aiManager/page_bg.png) no-repeat center / 100% 100%;
+  .ant-layout-header {
+    height: auto;
+    padding: 10px 20px 0;
+    background-color: transparent;
+  }
+  .ant-layout {
+    background-color: transparent;
+    .ant-layout-sider {
+      max-height: 100%;
+      overflow: auto;
+      box-shadow: 0px 4px 10px 0px #e2e4ff;
+      background-color: #fff;
+      margin: 20px;
+      border-radius: 12px;
+    }
+    .ant-layout-content {
+      min-width: 1000px;
+      box-shadow: 0px 4px 10px 0px #e2e4ff;
+      background-color: #fff;
+      margin: 20px 20px 20px 0;
+      border-radius: 16px;
+      padding: 20px;
+      .ant-pro-query-filter.ant-pro-query-filter {
+        padding: 24px 0 0;
+      }
+      .ant-pro-card .ant-pro-card-body {
+        padding-inline: 0px;
+        padding-block: 0px;
+      }
+    }
+  }
+
+  // 滚动条宽度设置小一点
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+  }
+  // 横向滚动条样式设置: 高度为6px
+  ::-webkit-scrollbar:horizontal {
+    height: 4px;
+  }
+}

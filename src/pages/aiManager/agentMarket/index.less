@@ -1,0 +1,29 @@
+.agent-market-wrap {
+  height: 100%;
+  background-color: #fff;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  .ant-tabs .ant-tabs-tab {
+    margin: 0;
+    font-size: 16px;
+    width: 128px;
+    justify-content: center;
+  }
+  .ant-tabs-tab-active {
+    background: #0748c805;
+  }
+  .agent-market-card-list {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 18px;
+    .agent-market-card-item {
+      flex-basis: calc(25% - 13.5px);
+    }
+  }
+}

@@ -1,0 +1,120 @@
+.home-page {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  min-height: 100%;
+  background-size: 100% 100%;
+  background-image: url('https://saas-2-min-pro.oss-cn-hangzhou.aliyuncs.com/images/hospital-app/admin/bg1.png');
+
+  .main-center {
+    margin: 0 auto;
+    width: 100%;
+    // max-width: 1784px;
+    height: 100%;
+    padding-left: 14%;
+    padding-right: 14%;
+
+    .box-wrap {
+      margin-top: 10px;
+      margin-bottom: 10px;
+      width: 100%;
+      padding-bottom: 53%;
+      position: relative;
+
+      .fixed-innner {
+        background-size: 100% 100%;
+        background-image: url('https://saas-2-min-pro.oss-cn-hangzhou.aliyuncs.com/images/hospital-app/admin/box2.png');
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        padding-left: 4%;
+        padding-right: 4%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .left-img {
+          width: 58%;
+        }
+
+        .right-btn-wrap {
+          width: 42%;
+          .main-title-wrap {
+            display: inline-block;
+            background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+            border-radius: 100px;
+            padding: 5% 12% 8% 5%;
+            cursor: pointer;
+
+            &:nth-child(2) {
+              margin-top: 10%;
+            }
+
+            .big-title {
+              font-size: 2.2vw;
+              color: #333;
+              font-family: PangMenFont;
+            }
+
+            .blue-text {
+              color: #2777ff;
+            }
+
+            .sub-title {
+              margin-top: 6%;
+
+              .small-text {
+                font-size: 1vw;
+                color: #1c1c1e;
+              }
+            }
+
+            .link {
+              margin-top: 6%;
+              width: 40%;
+              padding-top: 2%;
+              padding-bottom: 2%;
+              border-radius: 242px;
+              border: 1px solid #2777ff;
+              font-size: 1vw;
+              color: #2777ff;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+
+              .jiantou-img {
+                width: 10%;
+                height: 10%;
+                margin-left: 10%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .logo-wrap {
+    width: 100%;
+    .logo {
+      width: 15%;
+    }
+  }
+
+  .footer-wrap {
+    width: 100%;
+    text-align: center;
+    font-size: 0.8vw;
+    color: #9e9e9e;
+    > div:nth-child(2) {
+      margin-top: 5px;
+    }
+  }
+}

@@ -1,0 +1,248 @@
+/**! 
+ * @uiw/reset.css v1.0.6 
+ * A tiny modern CSS reset. 
+ * 
+ * Copyright (c) 2022 
+ * https://github.com/uiwjs/reset-css 
+ * Licensed under the MIT license 
+ */
+
+html,
+body,
+p,
+ol,
+ul,
+li,
+dl,
+dt,
+dd,
+blockquote,
+figure,
+fieldset,
+legend,
+textarea,
+pre,
+iframe,
+hr,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+article,
+aside,
+details,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+  font-weight: normal;
+}
+
+/* List */
+ul {
+  list-style: none;
+}
+
+/* Form */
+button,
+input,
+select,
+textarea {
+  margin: 0;
+}
+
+/* Box sizing */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/* Media */
+embed,
+iframe,
+object,
+video {
+  height: auto;
+  max-width: 100%;
+}
+
+audio {
+  max-width: 100%;
+}
+
+/* Iframe */
+iframe {
+  border: 0;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+td,
+th {
+  padding: 0;
+  text-align: left;
+}
+
+// :root:root {
+//     --adm-color-primary: #ff4d4f;
+// }
+
+#root,
+body,
+html {
+  height: 100%;
+  color: #333;
+}
+// @import '//at.alicdn.com/t/c/font_4049309_0sq0x7lrjcnb.css';
+
+.ant-menu-item-selected {
+  position: relative;
+
+  &::before {
+    content: '';
+    height: 100%;
+    width: 4px;
+    background-color: #2979ff;
+    position: absolute;
+    left: 0;
+  }
+}
+
+.ant-picker {
+  width: 100% !important;
+}
+
+.ant-modal-title {
+  margin-bottom: 32px;
+}
+
+:where(.css-dev-only-do-not-override-v3bmi7).ant-btn-link {
+  padding: 0;
+}
+
+.d-flex {
+  display: flex;
+  align-items: center;
+  flex-wrap: no-wrap;
+}
+
+.ellipsis-column {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 260px;
+}
+
+// 一行...
+.ellipsisOne {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 两行...
+.ellipsisTwo {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.ant-btn-link {
+  // color: #FF4D4F;
+  padding: 0;
+}
+
+.custom-modal {
+  &.lingShan {
+    .ant-btn-primary {
+      color: #ffffff;
+      border: 1px solid #4068d4;
+      background-color: #4068d4;
+      &:hover {
+        opacity: 0.8;
+        background-color: #4068d4;
+      }
+    }
+    .ant-btn-default {
+      color: #4068d4;
+      border: 1px solid #4068d4;
+      background-color: #4068d40f;
+      &:hover {
+        color: #4068d4;
+        border: 1px solid #4068d4;
+      }
+    }
+  }
+  &.suShan {
+    .ant-btn-primary {
+      color: #ffffff;
+      border: 1px solid #24bf96;
+      background-color: #24bf96;
+      &:hover {
+        opacity: 0.8;
+        background-color: #24bf96cc;
+      }
+    }
+    .ant-btn-default {
+      color: #24bf96;
+      border: 1px solid #24bf96;
+      background-color: #24bf960f;
+      &:hover {
+        color: #24bf96;
+        border: 1px solid #24bf96;
+      }
+    }
+  }
+}
+.ant-modal-close-x {
+  width: 32px;
+  height: 32px;
+}
+
+// // 预览图片层级
+// :where(.css-dev-only-do-not-override-1wxlvbl).ant-image-preview-root .ant-image-preview-mask {
+//   z-index: 999999;
+// }
+// :where(.css-dev-only-do-not-override-1wxlvbl).ant-image-preview-root .ant-image-preview-wrap {
+//   z-index: 999999;
+// }
+:where(.css-dev-only-do-not-override-1wxlvbl).ant-image-preview-root .ant-image-preview-mask,
+:where(.css-dev-only-do-not-override-1wxlvbl).ant-image-preview-operations-wrapper,
+:where(.css-dev-only-do-not-override-1wxlvbl).ant-image-preview-root .ant-image-preview-wrap {
+  z-index: 999999;
+}
+
+@font-face {
+  font-family: 'PangMenFont'; /* 自定义字体名称 */
+  src: url('@/assets/PangMenZhengDaoBiaoTiTiMianFeiBan-2.ttf');
+  font-weight: normal;
+  font-style: normal;
+}

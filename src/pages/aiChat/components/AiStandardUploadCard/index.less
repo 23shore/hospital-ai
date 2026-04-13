@@ -1,0 +1,118 @@
+.ai-standard-upload-card {
+    margin-top: 44px;
+    position: relative;
+    background: linear-gradient(180deg, #ffffff 9%, #ffffff 100%);
+    box-shadow: 0px 4px 10px 0px rgba(12, 41, 93, 0.0902);
+    border-radius: 8px;
+    .aicAvatar {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      top: -28px;
+      text-align: center;
+      .aicTitle {
+        font-weight: 500;
+        font-size: 18px;
+        color: #3d2521;
+        margin-top: 8px;
+      }
+    }
+    .aicContent {
+      min-height: 100px;
+      border: 1px solid #fff;
+      border-radius: 8px;
+      padding: 68px 16px 0;
+      .aicContentText {
+        font-weight: 400;
+        font-size: 14px;
+        color: #1c1c1e;
+        line-height: 27px;
+        text-align: center;
+      }
+      .aicContentInput {
+        margin-top: 8px;
+        font-size: 14px;
+        color: rgba(61, 61, 61, 0.5);
+        line-height: 24px;
+      }
+      .cLine {
+        width: calc(100% - 32px);
+        height: 7px;
+        margin-top: 12px;
+      }
+      .aicContentUpload {
+        display: block;
+        margin: 12px auto;
+        width: 90%;
+        .upload-text {
+          font-weight: 400;
+          font-size: 14px;
+          color: #1c1c1e;
+        }
+      }
+    }
+  
+    &.lingShan {
+      .aicContent {
+        background: linear-gradient(
+          180deg,
+          rgba(241, 245, 255, 0.8) 10%,
+          rgba(255, 255, 255, 0) 20%,
+          rgba(255, 255, 255, 0) 80%,
+          rgba(241, 245, 255, 0.6) 100%
+        );
+      }
+      .upload-text{
+        color: #4068D4;
+      }
+    }
+    &.suShan {
+      .aicContent {
+        background: linear-gradient(
+          180deg,
+          rgba(239, 252, 249, 0.8) 10%,
+          rgba(255, 255, 255, 0) 20%,
+          rgba(255, 255, 255, 0) 80%,
+          rgba(239, 252, 249, 0.6) 100%
+        );
+      }
+      .upload-text{
+        color: #4068D4;
+      }
+    }
+   
+  }
+
+  .tip-cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 12px;
+    .tip-card{
+        flex: 1;
+        background: linear-gradient(180deg, rgba(241, 245, 255, 0.8) 10%, rgba(255, 255, 255, 0) 20%, rgba(255, 255, 255, 0) 80%, rgba(255, 255, 255, 1) 100%);
+    box-shadow: 0px 4px 10px 0px rgba(12, 41, 93, 0.0902);
+    padding: 16px;
+    border-radius: 8px;
+        .tip-card-title{
+            font-size: 14px;
+            font-weight: 500;
+            font-size: 14px;
+            color: #323233;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            img{
+                width: 20px;
+            }
+        }
+        .tip-card-tips{
+            font-size: 12px;
+            font-weight: 400;
+            font-size: 12px;
+            color: #979797;
+        }
+    }
+}
+  

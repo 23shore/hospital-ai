@@ -1,0 +1,266 @@
+.blood-page {
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .blood-page-wrap {
+        flex: 1;
+        padding: 16px 16px 0 16px;
+        display: flex;
+        gap: 12px;
+        font-size: 13px;
+        min-height: 0;
+    }
+
+    .blood-page-left {
+        flex: 1;
+        // background-color: #fff;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        .blood-page-left-top {
+            border-radius: 8px;
+            background-color: #fff;
+
+            .left-top-head {
+                font-size: 14px;
+                background: #faedc2;
+                height: 32px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 8px 8px 0 0;
+            }
+
+            .left-top-result {
+                height: 30px;
+                background: rgba(19, 141, 255, 0.1);
+                line-height: 30px;
+                text-align: center;
+                font-weight: 500;
+                font-size: 14px;
+                color: #138DFF;
+            }
+
+            .left-top-cards {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 12px 20px;
+                gap: 32px;
+
+                .left-top-card {
+                    // flex: 1;
+                    min-width: 0px;
+                }
+
+                .left-top-card+.left-top-card {
+                    position: relative;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        left: -80px;
+                        top: 50%;
+                        transform: translateY(-50%);
+                        width: 1px;
+                        height: 80%;
+                        background: #E5E5E5;
+                    }
+                }
+
+                .left-top-card-title {
+                    font-size: 14px;
+                    color: #1C1C1E;
+                    margin-bottom: 6px;
+                }
+
+                .left-top-card-value {
+                    font-size: 14px;
+                    color: #1C1C1E;
+
+                    span {
+                        font-size: 18px;
+                        color: #138DFF;
+                        margin-right: 8px;
+                    }
+
+                }
+            }
+        }
+
+        .blood-page-left-bottom {
+            flex: 1;
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 16px;
+            min-height: 0;
+        }
+    }
+    .left-bottom-content{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        .blood-value{
+           
+            font-size: 68px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 500;
+            color: #fff;
+            width: 200px;
+            height: 200px;
+            background: #138DFF;
+            border-radius: 50%;
+            margin: 40px auto 0 auto;
+        }
+        .blood-tips{
+            font-size: 18px;
+            color: #999;
+            text-align: center;
+            margin-top: 24px;
+        }
+
+        .blood-page-steps{
+            flex: 1;
+            min-height: 0;
+            img{
+                object-fit: contain;
+                width: 100%;
+                height: 100%;
+            }
+        }
+         
+    }
+
+    .blood-page-right {
+        width: 49%;
+        height: 100%;
+        background: #FFFFFF;
+        border-radius: 8px;
+
+        .blood-page-right-wrap {
+            height: 100%;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                padding: 16px;
+            }
+        }
+    }
+
+    .blood-page-title {
+        font-size: 16px;
+        color: #3d2521;
+        position: relative;
+        padding-left: 12px;
+        margin-bottom: 16px;
+
+        &::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 18px;
+            background: #138dff;
+        }
+    }
+
+    .blood-page-steps {
+        display: flex;
+        gap: 12px;
+
+        .blood-page-step {
+            flex: 1;
+            background: #f2f2f2;
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+            .blood-page-step-title {
+                font-size: 14px;
+                color: #FF5555;
+                margin-bottom: 6px;
+            }
+
+            .blood-page-step-img {
+                margin-top: 12px;
+                text-align: center;
+                flex: 1;
+                min-height: 0;
+                img{
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+
+    .left-bottom-footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        margin-top: 24px;
+
+        .blood-page-btn {
+            width: 249px;
+            height: 44px;
+            background: #ff6767;
+            border-radius: 22px;
+            font-weight: 500;
+            font-size: 16px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+    }
+
+    .blood-page-footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 60px;
+        font-size: 16px;
+        gap: 68px;
+
+        .blood-page-footer-btn {
+            width: 96px;
+            height: 38px;
+            background: #fff;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #3D2521;
+        }
+
+        .blood-page-footer-btn+.blood-page-footer-btn {
+            width: 96px;
+            height: 38px;
+            background: #FF6767;
+            border-radius: 10px;
+            color: #fff;
+            border: none;
+        }
+
+        .disabled {
+            background: #ccc !important;
+            color: #fff !important;
+        }
+    }
+}

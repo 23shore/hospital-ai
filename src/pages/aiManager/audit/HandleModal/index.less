@@ -1,0 +1,85 @@
+.audit-handle-modal {
+  .ant-col {
+    display: flex;
+    flex-direction: column;
+
+    .b-title {
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 16px;
+      color: #1c1c1e;
+    }
+    .msg-block {
+      flex: 1;
+      background: #f6f7fb;
+      border-radius: 12px;
+      padding: 16px 16px 0;
+      .user-info {
+        display: flex;
+        align-items: center;
+        .avatar {
+          border-radius: 100%;
+          padding: 1px;
+          background: linear-gradient(180deg, #4068d4 0%, #ffe8e5 100%);
+        }
+        .info {
+          flex: 1;
+          padding-left: 16px;
+          font-size: 14px;
+          color: #3d3d3d;
+          position: relative;
+          .name {
+            font-size: 14px;
+            color: #3d3d3d;
+            padding-bottom: 6px;
+          }
+          .email {
+            color: #aaa;
+          }
+          .state {
+            position: absolute;
+            right: 0;
+            top: 0;
+            .ant-tag {
+              margin: 0;
+            }
+          }
+        }
+      }
+      .ant-divider {
+        margin: 14px 0;
+      }
+      .item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding-bottom: 16px;
+        span {
+          flex-shrink: 0;
+        }
+        div {
+          flex: 1;
+          text-align: right;
+          word-break: break-word;
+          &.ell-one-line {
+            cursor: pointer;
+            overflow: hidden; /* 隐藏溢出内容 */
+            white-space: nowrap; /* 强制文本在一行显示 */
+            text-overflow: ellipsis; /* 文本溢出时显示省略号 */
+          }
+        }
+      }
+      .other {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding-bottom: 16px;
+        div {
+          text-align: justify;
+          word-break: break-word;
+        }
+      }
+    }
+  }
+}

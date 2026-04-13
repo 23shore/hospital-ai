@@ -1,0 +1,10 @@
+declare module '*.svg';
+declare module '*.png';
+declare module '*.jpg';
+declare module '*.jpeg';
+declare module '*.gif';
+declare module '*.bmp';
+declare module '*.tiff';
+declare module 'quill-image-extend-module';
+declare module 'quill-image-resize-module';
+declare module 'quill-image-drop-module';

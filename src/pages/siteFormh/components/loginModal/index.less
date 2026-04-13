@@ -1,0 +1,143 @@
+.login-modal {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6392);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index:100;
+
+  .main-login-box {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 1250px;
+    height: 740px;
+    background: #ffffff;
+    border-radius: 24px;
+    transform-origin: center center;
+    transition: transform 0.3s ease;
+
+    .close-icon {
+      position: absolute;
+      right: -30px;
+      top: -20px;
+      cursor: pointer;
+      .anticon {
+        font-size: 32px;
+        color: #cdcdcd;
+      }
+    }
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .left-form-wrap {
+      width: calc(100% - 611px);
+      height: 740px;
+      box-sizing: border-box;
+      padding: 70px 46px;
+      .left-title {
+        font-size: 32px;
+        color: #333333;
+        font-weight: bold;
+      }
+
+      .ant-form {
+        margin-top: 20px;
+
+        .ant-col {
+          margin-top: 10px;
+        }
+        label {
+          font-size: 22px;
+          color: #888888;
+          &::before {
+            display: none;
+          }
+        }
+
+        .ant-input {
+          height: 55px;
+          border: none;
+          padding: 0;
+          border-radius: 0;
+          border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+          font-size: 20px;
+          &:focus {
+            box-shadow: none;
+          }
+        }
+
+       
+        .ant-input-group-addon {
+          border-radius: 0;
+          border: 1px solid rgba(0, 0, 0, 0.15);
+          .ant-btn{
+            font-size: 20px;
+          }
+        }
+
+        .ant-form-item-explain-error{
+          font-size: 18px;
+        }
+      }
+
+      .btn-submit {
+        font-size: 22px;
+        color: #ffffff;
+        width: 544px;
+        height: 64px;
+        border-radius: 10px;
+        background: linear-gradient(90deg, #2269f3 0%, #13b9fa 100%);
+      }
+
+      .agreement-wrap {
+        margin-top: 30px;
+        .read-text {
+          color: #9e9e9e;
+          font-size: 20px;
+          cursor: pointer;
+        }
+        .highlight {
+          color: #2269f3;
+          cursor: pointer;
+          font-size: 20px;
+        }
+      }
+    }
+
+    .right-img-wrap {
+      width: 611px;
+      height: 740px;
+      background-image: url('@/assets/image/site/login.png');
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      background-position: center center;
+      box-sizing: border-box;
+      padding-top: 110px;
+      padding-left: 50px;
+
+      .right-name {
+        font-size: 36px;
+        color: #42424a;
+        font-weight: 500;
+        font-family: 'PangMenFont';
+
+        .red-text {
+          color: #e44444;
+        }
+      }
+
+      .right-sub-name {
+        margin-top: 40px;
+        font-size: 16px;
+        color: rgba(50, 50, 51, 0.52);
+      }
+    }
+  }
+}

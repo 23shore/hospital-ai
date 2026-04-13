@@ -1,0 +1,354 @@
+.lookModal {
+  .steps {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+    img {
+      width: 40px;
+      height: 10px;
+    }
+    .step {
+      color: #1c1c1e;
+      font-size: 16px;
+      &.lingShan {
+        &.active {
+          background-color: #4068d4;
+          color: #ffffff;
+          padding: 2px 12px;
+          border-radius: 16px;
+        }
+        &.pass {
+          color: #4068d4;
+        }
+      }
+      &.suShan {
+        &.active {
+          background-color: #24bf96;
+          color: #ffffff;
+          padding: 2px 12px;
+          border-radius: 16px;
+        }
+        &.pass {
+          color: #24bf96;
+        }
+      }
+    }
+  }
+  .content {
+    margin: 20px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    .content-title {
+      color: #1c1c1e;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .content-sub-title {
+      margin-top: 8px;
+      color: #1c1c1e;
+      font-size: 16px;
+    }
+    .content-item {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+      img {
+        width: 16px;
+        height: 16px;
+      }
+      span {
+        color: #7c7c7c;
+        font-size: 14px;
+      }
+    }
+
+    /* 相机预览视频 */
+    .camera-preview {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    .camera-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scaleX(-1); // 镜像翻转，使预览更自然
+    }
+
+    /* 相机取景框叠加层 */
+    .camera-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .camera-frame {
+      width: 50%;
+      height: 95%;
+      border: 3px dashed #fff;
+      border-radius: 12px;
+    }
+
+    /* 相机错误提示 */
+    .camera-error {
+      color: #f56c6c;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 4px;
+      width: 80%;
+    }
+
+    .content-image {
+      margin-top: 16px;
+      width: 100%;
+      background-color: #f5f7fc;
+      border-radius: 4px;
+      padding: 4px;
+      text-align: center;
+      img {
+        width: 40%;
+        height: auto;
+      }
+      &.lingShan {
+        background-color: #4068d40d;
+      }
+      &.suShan {
+        background-color: #24bf960d;
+      }
+    }
+
+    .content-actions {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 42px;
+      .action-default-wrap {
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+
+        .action-default {
+          border-radius: 50%;
+          background-color: #b3b3b32e;
+          width: 42px;
+          height: 42px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          img {
+            width: 16px;
+            height: 16px;
+          }
+        }
+        span {
+          color: #7c7c7c;
+          font-size: 14px;
+        }
+      }
+      .action-shoot-wrap {
+        cursor: pointer;
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        &:active {
+          opacity: 0.8;
+        }
+        &.lingShan {
+          border: 4px solid #4068d44d;
+          .action-shoot {
+            width: 24px;
+            height: 24px;
+            background-color: #4068d4;
+            border-radius: 4px;
+            &.active {
+              width: 32px;
+              height: 32px;
+              border-radius: 50%;
+            }
+          }
+        }
+        &.suShan {
+          border: 4px solid #24bf964d;
+          .action-shoot {
+            width: 24px;
+            height: 24px;
+            background-color: #24bf96;
+            border-radius: 4px;
+            &.active {
+              width: 32px;
+              height: 32px;
+              border-radius: 50%;
+            }
+          }
+        }
+      }
+    }
+
+    .content-left {
+      flex: 1;
+      flex-basis: 50%;
+      border: 1px solid #0000004d;
+      padding: 16px;
+      border-radius: 10px;
+      min-height: 400px;
+
+      display: flex;
+      flex-direction: column;
+    }
+    .content-right {
+      flex: 1;
+      flex-basis: 50%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .content-right-top {
+        flex: 1;
+        flex-basis: 50%;
+        border: 1px solid #0000004d;
+        padding: 16px;
+        border-radius: 10px;
+      }
+      .content-right-bottom {
+        flex: 1;
+        flex-basis: 50%;
+        border: 1px solid #0000004d;
+        padding: 16px;
+        border-radius: 10px;
+      }
+    }
+    .content-progress {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: row;
+      gap: 21px;
+      flex-wrap: nowrap;
+      .progress-item {
+        flex-basis: 33%;
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+        align-items: center;
+        img {
+          width: 142px;
+          height: 142px;
+          border-radius: 8px;
+          object-fit: cover;
+        }
+        .progress-item-text {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 6px;
+          color: #323233;
+          font-size: 14px;
+          img {
+            width: 16px;
+            height: 16px;
+          }
+          &.lingShan {
+            &.active {
+              color: #4068d4;
+              font-weight: bold;
+            }
+          }
+          &.suShan {
+            &.active {
+              color: #24bf96;
+              font-weight: bold;
+            }
+          }
+          &.error {
+            color: #ea4646 !important;
+          }
+        }
+      }
+    }
+  }
+  .footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    .footer-button {
+      cursor: pointer;
+      width: 216px;
+      height: 36px;
+      border-radius: 18px;
+      font-size: 14px;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      &:active {
+        opacity: 0.8;
+      }
+      &.lingShan {
+        &.primary {
+          border: 1px solid #4068d4;
+          background-color: #4068d4;
+          color: #ffffff;
+        }
+        &.plain {
+          border: 1px solid #4068d4;
+          background-color: #4068d40f;
+          color: #4068d4;
+        }
+        &.disabled {
+          border: 1px solid #b3b3b3;
+          background-color: #b3b3b3;
+          color: #ffffff;
+          &:hover {
+            cursor: not-allowed;
+          }
+        }
+      }
+      &.suShan {
+        &.primary {
+          border: 1px solid #24bf96;
+          background-color: #24bf96;
+          color: #ffffff;
+        }
+        &.plain {
+          border: 1px solid #24bf96;
+          background-color: #24bf960f;
+          color: #24bf96;
+        }
+        &.disabled {
+          border: 1px solid #b3b3b3;
+          background-color: #b3b3b3;
+          color: #ffffff;
+          &:hover {
+            cursor: not-allowed;
+          }
+        }
+      }
+    }
+  }
+}

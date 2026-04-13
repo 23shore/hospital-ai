@@ -1,0 +1,32 @@
+.answer-page{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    .answer-title{
+        font-size: 20px;
+        font-weight: 500;
+        color: #333333;
+        margin-bottom: 16px;
+        text-align: center;
+    }
+         .answer-content{
+         flex: 1;
+         min-height: 0;
+         overflow-y: auto;
+         background-color: #ffffff;
+         border-radius: 8px;
+         margin: 16px;
+         padding: 32px;
+         
+         .answer-question-item {
+           // margin-bottom: 24px;
+           
+           &:last-child {
+             margin-bottom: 0;
+           }
+         }
+     }
+    .answer-footer{
+        margin-bottom: 16px;
+    }
+}

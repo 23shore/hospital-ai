@@ -1,0 +1,73 @@
+.aiHeaderContainer {
+  margin-top: 44px;
+  position: relative;
+  background: linear-gradient(180deg, #ffffff 9%, #ffffff 100%);
+  box-shadow: 0px 4px 10px 0px rgba(12, 41, 93, 0.0902);
+  border-radius: 8px;
+
+  .kybg {
+    width: 104px;
+    height: 104px;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+  }
+  .aicAvatar {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .aicTitle {
+      width: 100%;
+      font-weight: 500;
+      font-size: 18px;
+      color: #3d2521;
+      margin-top: 8px;
+    }
+  }
+  .aicContent {
+    min-height: 100px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    padding: 80px 64px 32px;
+    .aicContentText {
+      font-weight: 400;
+      font-size: 14px;
+      color: #1c1c1e;
+      line-height: 27px;
+      text-align: center;
+    }
+    .aicSubContentText {
+      font-size: 14px;
+      color: #999;
+      text-align: center;
+      padding-top: 20px;
+    }
+  }
+
+  &.lingShan {
+    .aicContent {
+      background: linear-gradient(
+        180deg,
+        rgba(241, 245, 255, 0.8) 10%,
+        rgba(255, 255, 255, 0) 20%,
+        rgba(255, 255, 255, 0) 80%,
+        rgba(241, 245, 255, 0.6) 100%
+      );
+    }
+  }
+  &.suShan {
+    .aicContent {
+      background: linear-gradient(
+        180deg,
+        rgba(239, 252, 249, 0.8) 10%,
+        rgba(255, 255, 255, 0) 20%,
+        rgba(255, 255, 255, 0) 80%,
+        rgba(239, 252, 249, 0.6) 100%
+      );
+    }
+  }
+}

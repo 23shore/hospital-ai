@@ -1,0 +1,225 @@
+.conditioningPlanContainer {
+  pre {
+    white-space: pre-wrap;
+  }
+
+  width: 100%;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto;
+  padding: 16px;
+  box-sizing: border-box;
+
+  .loadingcontainer {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cardContainer {
+    margin-bottom: 14px;
+    background-color: #f7f5f3cc;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 14px;
+    line-height: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .cardTitleContainer {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+
+      .cardTitle {
+        color: #d35905;
+        font-size: 16px;
+        line-height: 24px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+
+        img {
+          width: 18px;
+          height: 18px;
+        }
+      }
+
+      .downIcon {
+        width: 12px;
+        transform: rotate(-90deg);
+        transition: transform 0.3s;
+      }
+
+      .rotate {
+        transform: rotate(0deg);
+      }
+    }
+
+    .recommendWrap {
+      margin-top: -4px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+
+      .recommendHeader {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        font-size: 15px;
+        color: #3b2b1c;
+        border-top: 4px double #D35905;
+        padding-top: 16px;
+        margin-top: 16px;
+
+        .recommendHeaderLine {
+          width: 4px;
+          height: 16px;
+          border-radius: 4px;
+          background: linear-gradient(180deg, #ffb87a 0%, #f17326 100%);
+        }
+      }
+
+      .recommendList {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .recommendItem {
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+        background: rgba(211, 89, 5, 0.06);
+        border-radius: 12px;
+        padding: 10px;
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .recommendItemCoverWrapper {
+        position: relative;
+        width: 92px;
+        height: 92px;
+        flex: 0 0 92px;
+      }
+
+      .recommendItemCover {
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+        background: #fbeae0;
+      }
+
+      .recommendItemPlayIcon {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.35);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .recommendItemPlayIcon::after {
+        content: '';
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 6px 0 6px 10px;
+        border-color: transparent transparent transparent #fff;
+        margin-left: 2px;
+      }
+
+      .recommendItemContent {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .recommendItemRow {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 6px;
+      }
+
+      .recommendItemName {
+        font-size: 15px;
+        font-weight: 600;
+        color: #422d1c;
+      }
+
+      .recommendItemPrice {
+        font-size: 16px;
+        font-weight: 600;
+        color: #d35905;
+      }
+
+      .recommendItemDesc {
+        font-size: 12px;
+        line-height: 18px;
+        color: #8c7a6d;
+
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+
+  .reportTips {
+    margin-top: 12px;
+    border: 1px solid #ffa900;
+    background-color: #fdf6e5;
+    padding: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #323233c2;
+
+    img {
+      width: 12px;
+      height: 12px;
+      margin-right: 8px;
+    }
+  }
+
+  .markdown-body {
+    background: transparent;
+    font-size: 15px !important;
+  }
+
+  .markdown-body h3,
+  .markdown-body h4,
+  .markdown-body h5,
+  .markdown-body h6 {
+    font-weight: 400;
+    font-size: 15px !important;
+  }
+}
+
+.no-data-wrap {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

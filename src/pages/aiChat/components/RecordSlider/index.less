@@ -1,0 +1,105 @@
+.record-detail-wrap {
+  background: #fff;
+  // padding: 0 16px;
+  height: calc(100%);
+  overflow-y: auto;
+  .sider-header {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    font-size: 16px;
+    .title {
+      font-size: 20px;
+    }
+  }
+  .record-title {
+    font-weight: 500;
+    font-size: 16px;
+    color: #3d3d3d;
+    margin-bottom: 16px;
+    padding:0 16px;
+    word-wrap: break-word;
+  }
+  .record-user {
+    font-weight: 400;
+    font-size: 14px;
+    color: #3d3d3d;
+    padding:0 16px;
+    .record-user-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+  }
+  .record-problem-echarts,
+  .record-category-echarts {
+    background-color: #f7fafd;
+    margin:0 16px 16px 16px;
+  }
+  .record-book-item {
+    background: #f7fafd;
+    padding: 10px 8px;
+    margin:0 16px 12px 16px;
+    .record-book-item-title {
+      font-weight: 400;
+      font-size: 14px;
+      color: #1c1c1e;
+      // padding-bottom: 8px;
+    }
+    .record-book-item-content {
+      font-weight: 400;
+      font-size: 13px;
+      color: #979797;
+    }
+  }
+  .record-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 279px;
+    height: 43px;
+    background: rgba(64, 104, 212, 0.06);
+    border-radius: 214px 214px 214px 214px;
+    border: 1px solid rgba(64, 104, 212, 0.9216);
+    font-weight: 400;
+    font-size: 14px;
+    color: #4068d4;
+    margin-bottom: 16px;
+    cursor: pointer;
+  }
+  .record-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    
+    .loading-text {
+      font-size: 14px;
+      color: #666;
+    }
+  }
+  
+  .no-data-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    
+    .no-data-text {
+      font-size: 14px;
+      color: #999;
+    }
+  }
+}

@@ -1,0 +1,55 @@
+.thinking-wrap {
+  border-radius: 3px;
+  padding: 8px;
+  &.suShan {
+    background: rgba(220, 240, 238, 0.39);
+  }
+  &.lingShan {
+    background: rgba(95, 111, 255, 0.06);
+  }
+  .thinking-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .th_left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      .thinking {
+        width: 22px;
+      }
+      .thinking-text {
+        font-weight: 500;
+        font-size: 14px;
+        color: rgba(28, 28, 30, 0.8);
+      }
+      .anticon {
+        font-size: 16px;
+        color: rgba(28, 28, 30, 0.49);
+        transform: rotateX(40deg);
+        cursor: pointer;
+      }
+    }
+    .th_right {
+      padding-right: 40px;
+      .ant-progress-inner {
+        overflow: visible;
+        .ant-progress-text {
+          font-weight: 500;
+          font-size: 14px;
+          color: rgba(28, 28, 30, 0.8);
+          left: 40px;
+        }
+      }
+    }
+  }
+  .thinking-content {
+    margin-top: 12px;
+    margin-left: 12px;
+    margin-bottom: 12px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #3d3d3d;
+    line-height: 24px;
+  }
+}

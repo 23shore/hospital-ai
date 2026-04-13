@@ -1,0 +1,53 @@
+.ai-mgr-menus {
+  padding: 8px 0 22px;
+  text-align: center;
+  border-radius: 12px;
+  .item {
+    margin: 16px 0 0;
+    .icon-con {
+      margin: 0 24px;
+      background: rgba(203, 205, 208, 0.14);
+      border-radius: 6px;
+      padding: 10px 0;
+      img {
+        width: 42px;
+        height: 42px;
+      }
+    }
+    p {
+      font-size: 16px;
+      color: #1c1c1e;
+      margin: 16px 0 0;
+      white-space: nowrap;
+    }
+    &.active {
+      .icon-con {
+        background: rgba(70, 132, 255, 0.14);
+      }
+      p {
+        color: #4684ff;
+      }
+    }
+    &:hover {
+      cursor: pointer;
+      opacity: 0.8;
+    }
+  }
+  .no-login {
+    padding-top: 10px;
+    .item {
+      text-align: center;
+      .img {
+        width: 62px;
+        height: 62px;
+        background-color: #f2f2f2;
+        margin: 0 auto 10px;
+      }
+      .text {
+        height: 16px;
+        background-color: #f2f2f2;
+        margin: 0 20px 10px;
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+.answer {
+    &-question {
+        &-wrap {
+            padding: 0 50px;
+        }
+        &-header {
+            padding: 24px;
+            text-align: center;
+            font-size: 20px;
+            line-height: 1.4;
+            color: #1C1C1E;
+        }
+        &-title {
+            box-shadow: 0px 0px 5px 5px rgba(12,16,88,0.1);
+            border-radius: 20px;
+            line-height: 40px;
+            height: 40px;
+            padding: 0 24px;
+            color: #1C1C1E;
+        }
+        &-btn {
+            width: 100%;
+            height: 44px;
+            background-color: #FF6767;
+            color: #ffffff;
+            border-radius: 22px;
+            display: inline-block;
+            text-align: center;
+            line-height: 44px;
+
+            &:active {
+                opacity: 0.8;
+            }
+        }
+        &-list {
+            display: flex;
+            flex-flow: row nowrap;
+            overflow-x: auto;
+            gap: 16px;
+            flex: 1;
+            padding: 24px 16px 16px;
+        }
+
+        &-item {
+            padding-bottom: 24px;
+
+            :where(.css-dev-only-do-not-override-pwecl1).ant-input-outlined:focus, :where(.css-dev-only-do-not-override-pwecl1).ant-input-outlined:focus-within {
+                border-color: #4068D4 !important;
+            }
+            
+            &-title {
+                font-size: 20px;
+                padding-bottom: 20px;
+                color: #3D2521;
+                line-height: 1.4;
+                display: flex;
+                flex-flow: row nowrap;
+
+                &::before {
+                    content: '';
+                    display: block;
+                    width: 4px;
+                    height: 24px;
+                    background-color: #4068D4;
+                    margin-right: 16px;
+                    padding-top: 4px;
+                    margin-top: 2px;
+                }
+            }
+
+            &-icon {
+                width: 140px;
+                height: 140px;
+                max-height: 140px;
+                margin-bottom: 32px;
+                flex: 1;
+                margin-top: 20px;
+            }
+        }
+    }
+    td,
+    th {
+      padding: 0;
+      text-align: center!important;
+    }
+}

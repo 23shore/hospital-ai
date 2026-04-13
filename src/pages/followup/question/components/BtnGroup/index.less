@@ -1,0 +1,32 @@
+.btn {
+    &-group {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: 72px;
+
+        .disabled {
+            background-color: #CED1DD !important;
+            color: #6D707B !important;
+        }
+    }
+
+    &-item {
+        line-height: 40px;
+        background-color: #F5F9FF;
+        color: #1F2D64;
+        min-width: 100px;
+        border-radius: 8px;
+        text-align: center;
+        font-size: 16px;
+        &:active {
+            opacity: 0.8;
+        }
+
+        &-primary {
+            background-color: #FF6767;
+            color: #ffffff;
+        }
+    }
+}

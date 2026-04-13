@@ -1,0 +1,135 @@
+.userModalWrap {
+  .userModalWrap-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+    .ant-btn {
+      border: none;
+      border-radius: 2px;
+    }
+    .ant-btn-color-default {
+      background: #f2f3f5;
+      color: #4068d4;
+      &:hover {
+        background: #f2f3f5;
+        opacity: 0.8;
+      }
+    }
+  }
+  .umTitle {
+    text-align: center;
+    font-weight: 500;
+    font-size: 16px;
+    color: #1c1c1e;
+    padding-top: 18px;
+  }
+  .umDesc {
+    text-align: center;
+    font-size: 14px;
+    color: #727272;
+    padding-top: 14px;
+  }
+  .userList {
+    padding-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    .userItem {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 6px 42px 6px 12px;
+      border-radius: 25px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      &:hover,
+      &.active {
+        background: rgba(64, 104, 212, 0.08);
+        border: 1px solid #4068d4;
+        cursor: pointer;
+        div {
+          color: #4068d4;
+        }
+      }
+      img {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+      }
+      div {
+        font-size: 14px;
+        margin-left: 16px;
+        color: #1c1c1e;
+      }
+      .anticon {
+        display: none;
+      }
+      &:hover {
+        .anticon {
+          display: block;
+          font-size: 16px;
+          position: absolute;
+          right: 14px;
+          cursor: pointer;
+          color: #dddddd;
+          &:hover {
+            color: #bbbbbb;
+          }
+        }
+      }
+    }
+    .addUserItem {
+      padding: 12px 13px;
+      border-radius: 100%;
+      border: 1px solid #afc5ff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .anticon {
+        font-size: 24px;
+        color: #4068d4;
+      }
+      &:hover {
+        opacity: 0.9;
+      }
+      &.disabled {
+        cursor: not-allowed;
+        opacity: 0.5;
+      }
+    }
+  }
+  .umRadio {
+    padding-top: 16px;
+    .ant-radio-label {
+      color: #979797;
+    }
+  }
+  &.suShan {
+    .userModalWrap-footer {
+      .ant-btn-color-default {
+        color: #54b58e;
+      }
+    }
+    .userItem {
+      border-color: rgba(0, 0, 0, 0.08);
+      &:hover,
+      &.active {
+        background: rgba(85, 190, 158, 0.08);
+        border-color: #54b58e;
+        cursor: pointer;
+        div {
+          color: #54b58e;
+        }
+      }
+    }
+    .addUserItem {
+      border-color: #54b58e;
+      .anticon {
+        color: #54b58e;
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+.aiMedicalRecordWrap {
+  flex: 1;
+
+  .markdown-body {
+    ul,
+    li {
+      list-style: disc;
+    }
+    table {
+      width: 100%;
+      th,
+      td {
+        width: 1%;
+      }
+    }
+  }
+  .ant-alert {
+    align-items: flex-start;
+    .ant-alert-icon {
+      margin-top: 4px;
+    }
+  }
+  .mainCom {
+    height: 100%;
+    width: calc(85% + 20px);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .topCom {
+      flex: 1;
+      padding-left: 10px;
+      padding-right: 10px;
+      overflow-y: auto;
+      .welcomeTitle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 14px;
+        padding-bottom: 12px;
+        color: rgba(28, 28, 30, 0.61);
+        img {
+          width: 168px;
+        }
+      }
+    }
+    .bottomCom {
+      padding-left: 10px;
+      padding-right: 10px;
+
+      .quitRoomBtn {
+        border: 1px solid #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 16px;
+        border-radius: 8px;
+        .left {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          img {
+            width: 20px;
+            height: 20px;
+          }
+        }
+        .ant-btn-link {
+          padding: 0 16px;
+          border-radius: 24px;
+        }
+        &.lingShan {
+          background: linear-gradient(180deg, #f1f5ff 0%, rgba(255, 255, 255, 0) 50%, #f4f6ff 100%);
+          .ant-btn-link {
+            background: rgba(186, 205, 255, 0.1686);
+          }
+        }
+        &.suShan {
+          background: linear-gradient(180deg, #f3fdfa 5%, rgba(255, 255, 255, 0) 50%, rgba(4, 138, 104, 0.06) 100%);
+          .ant-btn-link {
+            background: rgba(222, 222, 222, 0.35);
+          }
+        }
+      }
+
+      .send-input {
+        position: relative;
+        padding: 16px 0;
+        .btn-wrap {
+          position: absolute;
+          left: 16px;
+          bottom: 32px;
+          z-index: 2;
+          .model-btn {
+            height: 28px;
+            &.active {
+              border-color: transparent;
+              background-color: rgba(186, 212, 255, 0.24);
+              color: #1c1c1e;
+            }
+          }
+        }
+        .ant-sender-content {
+          .ant-sender-input {
+            margin-bottom: 32px;
+          }
+        }
+      }
+    }
+  }
+}

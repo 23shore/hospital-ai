@@ -1,0 +1,111 @@
+.version-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  .version-modal-mask {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    // 兼容性补全 background-color（部分安卓不支持 8 位 16 进制透明色）
+    background-color: #000;
+    opacity: 0.5; // 等效 rgba(0, 0, 0, 0.5)
+  }
+
+  .version-modal-wrap {
+    background-image: url('@/assets/image/version_bg.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+    // background: #fff;
+    border-radius: 8px;
+    padding: 24px 16px;
+    width: calc(894px * 0.5);
+    height: calc(556px * 0.5);
+    // box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    // 兼容性补全 box-shadow
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    -webkit-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    -moz-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    -ms-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    -o-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+
+  }
+  .version-modal-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+    z-index: 20;
+    &:hover {
+      color: #666;
+    }
+  }
+  .version-modal-title {
+    font-size: 20px;
+    color: #1c1c1e;
+    span {
+      color: #2269f3;
+    }
+    span + span {
+      font-weight: 500;
+      font-size: 16px;
+      color: rgba(106, 106, 106, 0.66);
+      margin-left: 16px;
+    }
+  }
+  .version-modal-content {
+    padding: 4px 12px;
+  }
+  .version-modal-content-title {
+    padding-top: 16px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #1c1c1e;
+  }
+  .version-modal-content-content {
+    padding-top: 12px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #6a6a6a;
+    white-space: pre-line;
+    line-height: 1.75;
+  }
+  .version-modal-footer {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    .version-modal-btn {
+      width: 177px;
+      height: 40px;
+      font-weight: 500;
+      font-size: 16px;
+    //   line-height: 40px;
+      text-align: center;
+      color: #fff;
+      background: #537aff;
+      border-radius: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    //   gap: 16px;
+    }
+  }
+}

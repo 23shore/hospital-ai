@@ -1,0 +1,156 @@
+.sound-wrap {
+  height: 100%;
+  padding-top: 14px;
+  .sound-inner-card {
+    border-radius: 6px;
+    padding: 16px 14px 18px 14px;
+    height: 100%;
+    background-color: #e2e3e533;
+    .sound-text-show {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .hz-item {
+        text-align: center;
+        font-size: 14px;
+        color: rgba(158, 158, 158, 0.6);
+        font-weight: bold;
+        .py-text {
+          margin-top: 6px;
+        }
+      }
+    }
+
+    .bottom-c-flex {
+      height: calc(100% - 43px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sound-record-show {
+      background: #ffffff;
+      border-radius: 6px;
+      margin-top: 40px;
+      padding-top: 15px;
+      padding-bottom: 15px;
+
+      .flex-wrap {
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .sound-record-text {
+        margin-top: 10px;
+        font-size: 12px;
+        color: #9e9e9e;
+        text-align: center;
+      }
+    }
+
+    .sound-record-img {
+      margin-top: 25px;
+      margin-left: auto;
+      margin-right: auto;
+      width: 70px;
+      height: 70px;
+      display: block;
+      cursor: pointer;
+
+      &.no-click{
+        filter: grayscale(100%);
+        pointer-events: none;
+      }
+    }
+
+    .sound-record-tip {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #979797;
+      text-align: center;
+    }
+
+    .recording-result{
+      margin-top: 10px;
+      font-size: 12px;
+      color: #9E9E9E;
+      text-align: center;
+      cursor: pointer;
+      word-break:break-all;
+    }
+  }
+
+  // 波纹基础样式
+  .voice-effect {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px; /* 波形之间的间距 */
+    height: 60px;
+  }
+
+  .wave {
+    width: 1px;
+    background: #4a90e2;
+    border-radius: 0.5px;
+    transform-origin: center;
+    /* 非录音状态的静态高低变化 */
+    transform: scaleY(0.3);
+    opacity: 0.4;
+    transition: all 0.3s ease;
+
+    &.active {
+      animation: wave-pulse 1.2s infinite ease-in-out;
+      /* 录音状态时覆盖静态样式 */
+      transform: scaleY(1);
+      opacity: 1;
+    }
+  }
+
+  @keyframes wave-pulse {
+    0%,
+    100% {
+      transform: scaleY(0.2);
+      opacity: 0.6;
+    }
+    50% {
+      transform: scaleY(1);
+      opacity: 1;
+    }
+  }
+
+  &.lingShan {
+    // .sound-inner-card {
+    //   background: #f1f5fe;
+    // }
+
+    .sound-text-show {
+      .hz-item.active {
+        color: #4068d4;
+      }
+    }
+
+    .wave {
+      background: #4068d4;
+    }
+  }
+
+  &.suShan {
+    // .sound-inner-card {
+    //   background: #def1ef;
+    // }
+
+    .sound-text-show {
+      .hz-item.active {
+        color: #54b58e;
+      }
+    }
+
+    .wave {
+      background: #54b58e;
+    }
+  }
+}
